@@ -1,0 +1,33 @@
+version: "3.1"
+
+rules:
+
+- rule: Say goodbye anytime the user says goodbye
+  steps:
+  - intent: goodbye
+  - action: utter_goodbye
+
+- rule: Say 'I am a bot' anytime the user challenges
+  steps:
+  - intent: bot_challenge
+  - action: utter_iamabot
+
+- rule: Répondre à la question sur la culture digitale
+  steps:
+  - intent: ask_culture_digitale
+  - action: utter_ask_culture_digitale
+
+- rule: Répondre aux questions sur le quiz
+  steps:
+  - intent: ask_quiz
+  - action: utter_ask_quiz
+
+- rule: Répondre aux questions sur les vidéos
+  steps:
+  - intent: ask_videos
+  - action: utter_ask_videos
+
+- rule: Répondre aux questions sur le profil
+  steps:
+  - intent: ask_profile
+  - action: utter_ask_profile

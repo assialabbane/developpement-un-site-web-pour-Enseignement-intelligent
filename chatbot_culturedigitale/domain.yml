@@ -1,0 +1,165 @@
+version: "3.1"
+
+intents:
+  - salutation
+  - goodbye
+  - bot_challenge
+  - au_revoir
+  - merci
+  - question_cours
+  - securite_informatique
+  - cloud_computing
+  - gestion_fichiers
+  - microsoft_word
+  - microsoft_excel
+  - microsoft_powerpoint
+  - ressources_pdf
+  - tutoriels_video
+  - exercices_pratiques
+  - recommandation_cours
+  - recherche_cours
+  - demander_quiz
+  - demander_ebooks
+  - demander_videos
+  - demander_tds
+  - demander_aide_navigation
+  - demander_thematiques
+  - demander_nouveautes
+  - demander_connexion
+  - demander_inscription
+  - demande_aide
+  - demande_assistance_technique
+  - demande_soutien_pedagogique
+  - demande_recommandation_personnalisee
+  - recherche_avancee
+  - ask_quiz
+  - ask_videos
+  - ask_culture_digitale
+  - ask_profile
+
+entities:
+  - search_term
+
+slots:
+  search_term:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: search_term
+
+responses:
+
+  utter_greet:
+    - text: "Bonjour ! Je suis l'assistant de Culture Digitale. Comment puis-je vous aider aujourd'hui ?"
+    - text: "Bienvenue sur Culture Digitale ! Je suis là pour vous guider. Que souhaitez-vous faire ?"
+
+  utter_goodbye:
+    - text: "Au revoir ! À bientôt."
+
+  utter_iamabot:
+    - text: "Je suis l'assistant de Culture Digitale, votre guide pour naviguer sur la plateforme !"
+
+  utter_salutation:
+    - text: "Bonjour ! Je suis l'assistant de Culture Digitale. Comment puis-je vous aider aujourd'hui ?"
+    - text: "Bienvenue sur Culture Digitale ! Je suis là pour vous guider. Que souhaitez-vous faire ?"
+
+  utter_au_revoir:
+    - text: "Au revoir ! N'hésitez pas à revenir si vous avez d'autres questions."
+    - text: "Merci de votre visite ! À bientôt sur Culture Digitale."
+
+  utter_merci:
+    - text: "De rien ! N'hésitez pas si vous avez d'autres questions."
+    - text: "Je suis là pour vous aider ! Avez-vous besoin d'autre chose ?"
+
+  utter_question_cours:
+    - text: "Vous trouverez tous nos cours dans la section 'Cours' accessible depuis le menu principal. Nous proposons des cours sur différents aspects de la culture digitale, adaptés à tous les niveaux."
+    - text: "Notre plateforme propose une variété de cours sur la culture digitale. Cliquez sur 'Cours' dans le menu pour découvrir notre catalogue complet."
+
+  utter_demander_quiz:
+    - text: "Les quiz sont disponibles pour tester vos connaissances. Vous pouvez y accéder après chaque cours ou directement depuis la section 'Quiz'. Vos résultats sont enregistrés dans votre profil."
+    - text: "Nous proposons des quiz interactifs pour évaluer votre progression. Connectez-vous et accédez à la section 'Quiz' pour commencer."
+
+  utter_demander_ebooks:
+    - text: "Notre bibliothèque d'ebooks est accessible dans la section 'E-books'. Vous y trouverez des ressources téléchargeables sur différents sujets de la culture digitale."
+    - text: "Les e-books sont disponibles au téléchargement. Consultez notre section 'E-books' pour accéder à toute notre documentation numérique."
+
+  utter_demander_videos:
+    - text: "Retrouvez nos vidéos pédagogiques dans la section 'Vidéos'. Chaque vidéo est accompagnée d'une description détaillée et de ressources complémentaires."
+    - text: "La section 'Vidéos' contient tous nos tutoriels et cours filmés. Vous pouvez les visionner directement sur la plateforme."
+
+  utter_demander_tds:
+    - text: "Les Travaux Dirigés (TD) sont disponibles dans la section 'TDs'. Ils vous permettent de mettre en pratique les concepts appris dans les cours."
+    - text: "Accédez à nos exercices pratiques dans la section 'TDs'. Chaque TD est conçu pour renforcer vos apprentissages."
+
+  utter_demander_aide_navigation:
+    - text: "Le site est organisé en plusieurs sections principales : Cours, Quiz, E-books, Vidéos et TDs. Utilisez le menu en haut de la page pour naviguer. Votre profil est accessible via l'icône en haut à droite."
+    - text: "Pour une navigation facile, utilisez le menu principal. Toutes les ressources sont classées par catégorie et accessibles depuis la page d'accueil."
+
+  utter_demander_inscription:
+    - text: "Pour vous inscrire, remplissez le formulaire avec vos informations et validez votre email."
+    - text: "L'inscription est gratuite ! Cliquez sur 'S'inscrire' et suivez les étapes. N'oubliez pas de confirmer votre email."
+
+  utter_demander_connexion:
+    - text: "Pour vous connecter, cliquez sur 'Connexion' en haut à droite. Entrez votre email et votre mot de passe. En cas d'oubli, utilisez 'Mot de passe oublié'."
+    - text: "La connexion se fait avec votre email et mot de passe. Si vous avez oublié vos identifiants, cliquez sur 'Mot de passe oublié'."
+
+  utter_demander_thematiques:
+    - text: "Nous couvrons de nombreux aspects de la culture digitale : transformation numérique, outils digitaux, communication en ligne, cybersécurité, et bien plus encore. Consultez notre catalogue de cours pour plus de détails."
+    - text: "Notre programme couvre les fondamentaux de la culture digitale : technologies web, médias sociaux, sécurité en ligne, outils collaboratifs, etc. Découvrez tous nos thèmes dans la section 'Cours'."
+
+  utter_securite_informatique:
+    - text: "Nos cours de sécurité informatique couvrent la protection des données, la cybersécurité, et les bonnes pratiques pour sécuriser vos appareils. Consultez la section 'Cours' pour plus de détails."
+
+  utter_cloud_computing:
+    - text: "Découvrez nos formations sur le cloud computing : stockage en ligne, services cloud (Google Drive, Dropbox, OneDrive), et partage sécurisé de fichiers. Rendez-vous dans la section 'Cours'."
+
+  utter_gestion_fichiers:
+    - text: "Apprenez à organiser efficacement vos fichiers et dossiers grâce à nos cours dédiés à la gestion des documents numériques. Consultez la section 'Cours'."
+
+  utter_microsoft_word:
+    - text: "Notre cours sur Microsoft Word vous aide à maîtriser le traitement de texte : mise en page, styles, tableaux et plus encore. Vous pouvez y accéder via la section 'Cours' puis 'Suite Office'."
+
+  utter_microsoft_excel:
+    - text: "Maîtrisez Excel avec nos formations : formules, graphiques, tableaux croisés dynamiques et analyse de données. Consultez la section 'Suite Office' dans nos cours."
+
+  utter_microsoft_powerpoint:
+    - text: "Créez des présentations professionnelles avec nos cours PowerPoint : animations, transitions, templates et design. Disponible dans la section 'Suite Office'."
+
+  utter_ressources_pdf:
+    - text: "Tous nos guides et ressources PDF sont disponibles dans la section 'E-books'. Vous pouvez les télécharger gratuitement après connexion."
+
+  utter_tutoriels_video:
+    - text: "Nos tutoriels vidéo sont accessibles dans la section 'Vidéos'. Vous y trouverez des démonstrations pratiques et des explications détaillées."
+
+  utter_exercices_pratiques:
+    - text: "Les exercices pratiques et travaux dirigés sont disponibles dans la section 'TDs'. Ils vous permettent de mettre en pratique vos apprentissages."
+
+  utter_ask_culture_digitale:
+    - text: "La culture digitale désigne l'ensemble des connaissances, compétences et usages liés au numérique et à Internet dans la société actuelle. Elle inclut la maîtrise des outils numériques, la compréhension des enjeux du digital, et l'adaptation aux nouvelles technologies."
+
+  utter_ask_quiz:
+    - text: "Pour passer un quiz, connectez-vous à votre compte, puis cliquez sur 'Quiz Interactifs' et sélectionnez le bouton 'Commencer' du quiz de votre choix."
+
+  utter_ask_videos:
+    - text: "Pour accéder aux vidéos, cliquez sur 'Tutoriels Vidéo' dans le menu principal. Vous y trouverez toutes nos formations vidéo classées par thème."
+
+  utter_ask_profile:
+    - text: "Pour voir ou modifier vos informations personnelles, cliquez sur 'Mon Profil' dans le menu en haut à droite de la page."
+
+  utter_demande_aide:
+    - text: "Je peux vous aider à naviguer sur Culture Digitale ! Je peux vous renseigner sur nos cours, quiz, vidéos, e-books, TDs, et vous guider dans l'utilisation de la plateforme. Que souhaitez-vous savoir ?"
+
+  utter_demande_assistance_technique:
+    - text: "En cas de problème technique, essayez d'abord de rafraîchir la page ou de vous reconnecter. Si le problème persiste, contactez notre support via le formulaire de contact."
+
+  utter_demande_soutien_pedagogique:
+    - text: "Si vous avez des difficultés avec un cours, consultez d'abord les ressources complémentaires (vidéos, e-books, TDs). Vous pouvez aussi refaire les quiz pour tester votre compréhension."
+
+actions:
+  - action_recommend_course
+  - action_search_course
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

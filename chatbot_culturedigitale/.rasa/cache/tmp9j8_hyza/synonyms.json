@@ -1,0 +1,16 @@
+{
+  "excel": "excel",
+  "word": "word",
+  "python": "python",
+  "powerpoint": "powerpoint",
+  "sécurité": "sécurité",
+  "gestion de projet": "gestion de projet",
+  "photoshop": "photoshop",
+  "javascript": "javascript",
+  "html": "html",
+  "css": "css",
+  "débutant": "débutant",
+  "intermédiaire": "intermédiaire",
+  "avancé": "avancé",
+  "expert": "expert"
+}

@@ -1,0 +1,795 @@
+2025-05-03 06:43:10 - Nouvelle requête reçue
+2025-05-03 06:43:10 - Données reçues: {"message":"hi","sessionId":"user_7a7qxhwz6lg"}
+2025-05-03 06:43:10 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-03 06:43:11 - Code HTTP: 200
+2025-05-03 06:43:11 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"\u00c0 bient\u00f4t ! Bon apprentissage num\u00e9rique."}]
+2025-05-03 06:43:11 - Requête traitée avec succès
+
+2025-05-03 06:43:18 - Nouvelle requête reçue
+2025-05-03 06:43:18 - Données reçues: {"message":"Salut","sessionId":"user_7a7qxhwz6lg"}
+2025-05-03 06:43:18 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-03 06:43:19 - Code HTTP: 200
+2025-05-03 06:43:19 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Bienvenue sur CultureDigitale ! Je suis l\u00e0 pour r\u00e9pondre \u00e0 vos questions sur la culture num\u00e9rique."}]
+2025-05-03 06:43:19 - Requête traitée avec succès
+
+2025-05-03 06:45:20 - Nouvelle requête reçue
+2025-05-03 06:45:20 - Données reçues: {"message":"hi","sessionId":"user_7a7qxhwz6lg"}
+2025-05-03 06:45:20 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-03 06:45:21 - Code HTTP: 200
+2025-05-03 06:45:21 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Au revoir ! N'h\u00e9sitez pas \u00e0 revenir si vous avez d'autres questions."}]
+2025-05-03 06:45:21 - Requête traitée avec succès
+
+2025-05-03 06:45:27 - Nouvelle requête reçue
+2025-05-03 06:45:27 - Données reçues: {"message":"Salut","sessionId":"user_7a7qxhwz6lg"}
+2025-05-03 06:45:27 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-03 06:45:27 - Code HTTP: 200
+2025-05-03 06:45:27 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Bonjour ! Je suis l'assistant de CultureDigitale. Comment puis-je vous aider aujourd'hui ?"}]
+2025-05-03 06:45:27 - Requête traitée avec succès
+
+2025-05-03 06:45:53 - Nouvelle requête reçue
+2025-05-03 06:45:53 - Données reçues: {"message":"Es-tu un robot ?","sessionId":"user_7a7qxhwz6lg"}
+2025-05-03 06:45:53 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-03 06:45:54 - Code HTTP: 200
+2025-05-03 06:45:54 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Je peux vous aider sur diff\u00e9rents sujets comme la s\u00e9curit\u00e9 informatique, le cloud computing, la gestion des fichiers, ou les logiciels de la suite Office. Que souhaitez-vous d\u00e9couvrir ?"}]
+2025-05-03 06:45:54 - Requête traitée avec succès
+
+2025-05-03 06:46:15 - Nouvelle requête reçue
+2025-05-03 06:46:15 - Données reçues: {"message":"où trouver les PDF ?","sessionId":"user_7a7qxhwz6lg"}
+2025-05-03 06:46:15 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-03 06:46:15 - Code HTTP: 200
+2025-05-03 06:46:15 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Nos guides PDF vous permettent d'apprendre \u00e0 votre rythme. Vous pouvez les t\u00e9l\u00e9charger dans la section 'Ressources Compl\u00e9mentaires'."}]
+2025-05-03 06:46:15 - Requête traitée avec succès
+
+2025-05-03 06:46:38 - Nouvelle requête reçue
+2025-05-03 06:46:38 - Données reçues: {"message":"au revoir","sessionId":"user_7a7qxhwz6lg"}
+2025-05-03 06:46:38 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-03 06:46:38 - Code HTTP: 200
+2025-05-03 06:46:38 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Au revoir ! N'h\u00e9sitez pas \u00e0 revenir si vous avez d'autres questions."}]
+2025-05-03 06:46:38 - Requête traitée avec succès
+
+2025-05-03 06:49:17 - Nouvelle requête reçue
+2025-05-03 06:49:17 - Données reçues: {"message":"Salur","sessionId":"user_7a7qxhwz6lg"}
+2025-05-03 06:49:17 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-03 06:49:18 - Code HTTP: 200
+2025-05-03 06:49:18 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Notre cours sur la s\u00e9curit\u00e9 informatique vous apprend \u00e0 prot\u00e9ger vos donn\u00e9es personnelles et professionnelles. Vous pouvez y acc\u00e9der via le menu 'Environnement Digital' ou directement \u00e0 l'adresse \/securite-informatique.html."}]
+2025-05-03 06:49:18 - Requête traitée avec succès
+
+2025-05-03 06:49:27 - Nouvelle requête reçue
+2025-05-03 06:49:27 - Données reçues: {"message":"Salut","sessionId":"user_7a7qxhwz6lg"}
+2025-05-03 06:49:27 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-03 06:49:27 - Code HTTP: 200
+2025-05-03 06:49:27 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Bonjour ! Je suis l'assistant de CultureDigitale. Comment puis-je vous aider aujourd'hui ?"}]
+2025-05-03 06:49:27 - Requête traitée avec succès
+
+2025-05-03 06:50:45 - Nouvelle requête reçue
+2025-05-03 06:50:45 - Données reçues: {"message":"hi","sessionId":"user_7a7qxhwz6lg"}
+2025-05-03 06:50:45 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-03 06:50:45 - Code HTTP: 200
+2025-05-03 06:50:45 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Au revoir ! N'h\u00e9sitez pas \u00e0 revenir si vous avez d'autres questions."}]
+2025-05-03 06:50:45 - Requête traitée avec succès
+
+2025-05-03 06:51:55 - Nouvelle requête reçue
+2025-05-03 06:51:55 - Données reçues: {"message":"Bonjour","sessionId":"user_7a7qxhwz6lg"}
+2025-05-03 06:51:55 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-03 06:51:56 - Code HTTP: 200
+2025-05-03 06:51:56 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Bonjour ! Je suis l'assistant de CultureDigitale. Comment puis-je vous aider aujourd'hui ?"}]
+2025-05-03 06:51:56 - Requête traitée avec succès
+
+2025-05-03 06:52:01 - Nouvelle requête reçue
+2025-05-03 06:52:01 - Données reçues: {"message":"Word","sessionId":"user_7a7qxhwz6lg"}
+2025-05-03 06:52:01 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-03 06:52:01 - Code HTTP: 200
+2025-05-03 06:52:01 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Notre cours sur Microsoft Word vous aide \u00e0 ma\u00eetriser le traitement de texte : mise en page, styles, tableaux et plus encore. Vous pouvez y acc\u00e9der via le menu 'Suite Office'."}]
+2025-05-03 06:52:01 - Requête traitée avec succès
+
+2025-05-04 21:43:02 - Nouvelle requête reçue
+2025-05-04 21:43:02 - Données reçues: {"message":"Hi","sessionId":"user_7a7qxhwz6lg"}
+2025-05-04 21:43:02 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-04 21:43:04 - ERREUR cURL: Failed to connect to localhost port 5005: Connection refused
+2025-05-04 21:43:04 - Code HTTP: 0
+2025-05-04 21:45:10 - Nouvelle requête reçue
+2025-05-04 21:45:10 - Données reçues: {"message":"hi","sessionId":"user_7a7qxhwz6lg"}
+2025-05-04 21:45:10 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-04 21:45:11 - Code HTTP: 200
+2025-05-04 21:45:11 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"\u00c0 bient\u00f4t ! Bon apprentissage num\u00e9rique."}]
+2025-05-04 21:45:11 - Requête traitée avec succès
+
+2025-05-04 21:45:14 - Nouvelle requête reçue
+2025-05-04 21:45:14 - Données reçues: {"message":"word","sessionId":"user_7a7qxhwz6lg"}
+2025-05-04 21:45:14 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-04 21:45:15 - Code HTTP: 200
+2025-05-04 21:45:15 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Notre cours sur Microsoft Word vous aide \u00e0 ma\u00eetriser le traitement de texte : mise en page, styles, tableaux et plus encore. Vous pouvez y acc\u00e9der via le menu 'Suite Office'."}]
+2025-05-04 21:45:15 - Requête traitée avec succès
+
+2025-05-04 21:45:34 - Nouvelle requête reçue
+2025-05-04 21:45:34 - Données reçues: {"message":"pdf","sessionId":"user_7a7qxhwz6lg"}
+2025-05-04 21:45:34 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-04 21:45:34 - Code HTTP: 200
+2025-05-04 21:45:34 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Nos guides PDF vous permettent d'apprendre \u00e0 votre rythme. Vous pouvez les t\u00e9l\u00e9charger dans la section 'Ressources Compl\u00e9mentaires'."}]
+2025-05-04 21:45:34 - Requête traitée avec succès
+
+2025-05-04 21:45:59 - Nouvelle requête reçue
+2025-05-04 21:45:59 - Données reçues: {"message":"au revoir","sessionId":"user_7a7qxhwz6lg"}
+2025-05-04 21:45:59 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-04 21:46:00 - Code HTTP: 200
+2025-05-04 21:46:00 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"\u00c0 bient\u00f4t ! Bon apprentissage num\u00e9rique."}]
+2025-05-04 21:46:00 - Requête traitée avec succès
+
+2025-05-04 21:46:12 - Nouvelle requête reçue
+2025-05-04 21:46:12 - Données reçues: {"message":"salut","sessionId":"user_7a7qxhwz6lg"}
+2025-05-04 21:46:12 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-04 21:46:12 - Code HTTP: 200
+2025-05-04 21:46:12 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Notre cours sur la s\u00e9curit\u00e9 informatique vous apprend \u00e0 prot\u00e9ger vos donn\u00e9es personnelles et professionnelles. Vous pouvez y acc\u00e9der via le menu 'Environnement Digital' ou directement \u00e0 l'adresse \/securite-informatique.html."}]
+2025-05-04 21:46:12 - Requête traitée avec succès
+
+2025-05-04 21:46:23 - Nouvelle requête reçue
+2025-05-04 21:46:23 - Données reçues: {"message":"Salut","sessionId":"user_7a7qxhwz6lg"}
+2025-05-04 21:46:23 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-04 21:46:23 - Code HTTP: 200
+2025-05-04 21:46:23 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Bienvenue sur CultureDigitale ! Je suis l\u00e0 pour r\u00e9pondre \u00e0 vos questions sur la culture num\u00e9rique."}]
+2025-05-04 21:46:23 - Requête traitée avec succès
+
+2025-05-07 14:01:54 - Nouvelle requête reçue
+2025-05-07 14:01:54 - Données reçues: {"message":"hi","sessionId":"user_7a7qxhwz6lg"}
+2025-05-07 14:01:54 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-07 14:01:57 - ERREUR cURL: Failed to connect to localhost port 5005: Connection refused
+2025-05-07 14:01:57 - Code HTTP: 0
+2025-05-07 17:28:14 - Nouvelle requête reçue
+2025-05-07 17:28:14 - Données reçues: {"message":"HI","sessionId":"user_7a7qxhwz6lg"}
+2025-05-07 17:28:14 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-07 17:28:17 - ERREUR cURL: Failed to connect to localhost port 5005: Connection refused
+2025-05-07 17:28:17 - Code HTTP: 0
+2025-05-08 14:59:17 - Nouvelle requête reçue
+2025-05-08 14:59:17 - Données reçues: {"message":"hi","sessionId":"user_7a7qxhwz6lg"}
+2025-05-08 14:59:17 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-08 14:59:20 - ERREUR cURL: Failed to connect to localhost port 5005: Connection refused
+2025-05-08 14:59:20 - Code HTTP: 0
+2025-05-08 15:38:57 - Nouvelle requête reçue
+2025-05-08 15:38:57 - Données reçues: {"message":"hi","sessionId":"user_7a7qxhwz6lg"}
+2025-05-08 15:38:57 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-08 15:39:00 - ERREUR cURL: Failed to connect to localhost port 5005: Connection refused
+2025-05-08 15:39:00 - Code HTTP: 0
+2025-05-08 15:42:47 - Nouvelle requête reçue
+2025-05-08 15:42:47 - Données reçues: {"message":"hi","sessionId":"user_7a7qxhwz6lg"}
+2025-05-08 15:42:47 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-08 15:42:50 - ERREUR cURL: Failed to connect to localhost port 5005: Connection refused
+2025-05-08 15:42:50 - Code HTTP: 0
+2025-05-08 15:43:29 - Nouvelle requête reçue
+2025-05-08 15:43:29 - Données reçues: {"message":"Hi","sessionId":"user_7a7qxhwz6lg"}
+2025-05-08 15:43:29 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-08 15:43:32 - ERREUR cURL: Failed to connect to localhost port 5005: Connection refused
+2025-05-08 15:43:32 - Code HTTP: 0
+2025-05-08 15:44:32 - Nouvelle requête reçue
+2025-05-08 15:44:32 - Données reçues: {"message":"word","sessionId":"user_7a7qxhwz6lg"}
+2025-05-08 15:44:32 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-08 15:44:35 - ERREUR cURL: Failed to connect to localhost port 5005: Connection refused
+2025-05-08 15:44:35 - Code HTTP: 0
+2025-05-08 15:45:29 - Nouvelle requête reçue
+2025-05-08 15:45:29 - Données reçues: {"message":"word","sessionId":"user_7a7qxhwz6lg"}
+2025-05-08 15:45:29 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-08 15:45:32 - ERREUR cURL: Failed to connect to localhost port 5005: Connection refused
+2025-05-08 15:45:32 - Code HTTP: 0
+2025-05-08 15:46:22 - Nouvelle requête reçue
+2025-05-08 15:46:22 - Données reçues: {"message":"goodbye","sessionId":"user_7a7qxhwz6lg"}
+2025-05-08 15:46:22 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-08 15:46:25 - ERREUR cURL: Failed to connect to localhost port 5005: Connection refused
+2025-05-08 15:46:25 - Code HTTP: 0
+2025-05-08 15:47:03 - Nouvelle requête reçue
+2025-05-08 15:47:03 - Données reçues: {"message":"Hi","sessionId":"user_7a7qxhwz6lg"}
+2025-05-08 15:47:03 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-08 15:47:05 - ERREUR cURL: Failed to connect to localhost port 5005: Connection refused
+2025-05-08 15:47:05 - Code HTTP: 0
+2025-05-08 15:47:08 - Nouvelle requête reçue
+2025-05-08 15:47:08 - Données reçues: {"message":"goodbye","sessionId":"user_7a7qxhwz6lg"}
+2025-05-08 15:47:08 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-08 15:47:12 - Code HTTP: 200
+2025-05-08 15:47:12 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Au revoir ! N'h\u00e9sitez pas \u00e0 revenir si vous avez d'autres questions."}]
+2025-05-08 15:47:12 - Requête traitée avec succès
+
+2025-05-08 15:47:22 - Nouvelle requête reçue
+2025-05-08 15:47:22 - Données reçues: {"message":"word","sessionId":"user_7a7qxhwz6lg"}
+2025-05-08 15:47:22 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-08 15:47:22 - Code HTTP: 200
+2025-05-08 15:47:22 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Notre cours sur Microsoft Word vous aide \u00e0 ma\u00eetriser le traitement de texte : mise en page, styles, tableaux et plus encore. Vous pouvez y acc\u00e9der via le menu 'Suite Office'."}]
+2025-05-08 15:47:22 - Requête traitée avec succès
+
+2025-05-08 15:47:29 - Nouvelle requête reçue
+2025-05-08 15:47:29 - Données reçues: {"message":"excel","sessionId":"user_7a7qxhwz6lg"}
+2025-05-08 15:47:29 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-08 15:47:29 - Code HTTP: 200
+2025-05-08 15:47:29 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Notre cours sur Excel vous permet d'exploiter la puissance du tableur pour analyser des donn\u00e9es et cr\u00e9er des graphiques. Vous pouvez y acc\u00e9der via le menu 'Suite Office'."}]
+2025-05-08 15:47:29 - Requête traitée avec succès
+
+2025-05-08 15:47:32 - Nouvelle requête reçue
+2025-05-08 15:47:32 - Données reçues: {"message":"pdf","sessionId":"user_7a7qxhwz6lg"}
+2025-05-08 15:47:32 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-08 15:47:32 - Code HTTP: 200
+2025-05-08 15:47:32 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Nos guides PDF vous permettent d'apprendre \u00e0 votre rythme. Vous pouvez les t\u00e9l\u00e9charger dans la section 'Ressources Compl\u00e9mentaires'."}]
+2025-05-08 15:47:32 - Requête traitée avec succès
+
+2025-05-08 15:47:41 - Nouvelle requête reçue
+2025-05-08 15:47:41 - Données reçues: {"message":"quiz","sessionId":"user_7a7qxhwz6lg"}
+2025-05-08 15:47:41 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-08 15:47:41 - Code HTTP: 200
+2025-05-08 15:47:41 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Au revoir ! N'h\u00e9sitez pas \u00e0 revenir si vous avez d'autres questions."}]
+2025-05-08 15:47:41 - Requête traitée avec succès
+
+2025-05-08 15:48:03 - Nouvelle requête reçue
+2025-05-08 15:48:03 - Données reçues: {"message":"Coucou","sessionId":"user_7a7qxhwz6lg"}
+2025-05-08 15:48:03 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-08 15:48:03 - Code HTTP: 200
+2025-05-08 15:48:03 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Bonjour ! Je suis l'assistant de CultureDigitale. Comment puis-je vous aider aujourd'hui ?"}]
+2025-05-08 15:48:03 - Requête traitée avec succès
+
+2025-05-08 15:48:28 - Nouvelle requête reçue
+2025-05-08 15:48:28 - Données reçues: {"message":"Salut","sessionId":"user_7a7qxhwz6lg"}
+2025-05-08 15:48:28 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-08 15:48:29 - Code HTTP: 200
+2025-05-08 15:48:29 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Bonjour ! Je suis l'assistant de CultureDigitale. Comment puis-je vous aider aujourd'hui ?"}]
+2025-05-08 15:48:29 - Requête traitée avec succès
+
+2025-05-08 16:03:30 - Nouvelle requête reçue
+2025-05-08 16:03:30 - Données reçues: {"message":"hi","sessionId":"user_7a7qxhwz6lg"}
+2025-05-08 16:03:30 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-08 16:03:33 - ERREUR cURL: Failed to connect to localhost port 5005: Connection refused
+2025-05-08 16:03:33 - Code HTTP: 0
+2025-05-08 18:15:07 - Nouvelle requête reçue
+2025-05-08 18:15:07 - Données reçues: {"message":"word","sessionId":"user_7a7qxhwz6lg"}
+2025-05-08 18:15:07 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-08 18:15:10 - ERREUR cURL: Failed to connect to localhost port 5005: Connection refused
+2025-05-08 18:15:10 - Code HTTP: 0
+2025-05-08 18:15:21 - Nouvelle requête reçue
+2025-05-08 18:15:21 - Données reçues: {"message":"hi","sessionId":"user_7a7qxhwz6lg"}
+2025-05-08 18:15:21 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-08 18:15:23 - ERREUR cURL: Failed to connect to localhost port 5005: Connection refused
+2025-05-08 18:15:23 - Code HTTP: 0
+2025-05-08 18:16:57 - Nouvelle requête reçue
+2025-05-08 18:16:57 - Données reçues: {"message":"HI","sessionId":"user_7a7qxhwz6lg"}
+2025-05-08 18:16:57 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-08 18:16:59 - Code HTTP: 200
+2025-05-08 18:16:59 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Au revoir ! N'h\u00e9sitez pas \u00e0 revenir si vous avez d'autres questions."}]
+2025-05-08 18:16:59 - Requête traitée avec succès
+
+2025-05-08 18:17:06 - Nouvelle requête reçue
+2025-05-08 18:17:06 - Données reçues: {"message":"word","sessionId":"user_7a7qxhwz6lg"}
+2025-05-08 18:17:06 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-08 18:17:06 - Code HTTP: 200
+2025-05-08 18:17:06 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Notre cours sur Microsoft Word vous aide \u00e0 ma\u00eetriser le traitement de texte : mise en page, styles, tableaux et plus encore. Vous pouvez y acc\u00e9der via le menu 'Suite Office'."}]
+2025-05-08 18:17:06 - Requête traitée avec succès
+
+2025-05-08 18:17:54 - Nouvelle requête reçue
+2025-05-08 18:17:54 - Données reçues: {"message":"Coucou","sessionId":"user_7a7qxhwz6lg"}
+2025-05-08 18:17:54 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-08 18:17:54 - Code HTTP: 200
+2025-05-08 18:17:54 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Bienvenue sur CultureDigitale ! Je suis l\u00e0 pour r\u00e9pondre \u00e0 vos questions sur la culture num\u00e9rique."}]
+2025-05-08 18:17:54 - Requête traitée avec succès
+
+2025-05-09 18:21:32 - Nouvelle requête reçue
+2025-05-09 18:21:32 - Données reçues: {"message":"hi","sessionId":"user_7a7qxhwz6lg"}
+2025-05-09 18:21:32 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-09 18:21:35 - ERREUR cURL: Failed to connect to localhost port 5005: Connection refused
+2025-05-09 18:21:35 - Code HTTP: 0
+2025-05-09 18:29:13 - Nouvelle requête reçue
+2025-05-09 18:29:13 - Données reçues: {"message":"coucou","sessionId":"user_7a7qxhwz6lg"}
+2025-05-09 18:29:13 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-09 18:29:16 - Code HTTP: 200
+2025-05-09 18:29:16 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Bienvenue sur CultureDigitale ! Je suis l\u00e0 pour r\u00e9pondre \u00e0 vos questions sur la culture num\u00e9rique."}]
+2025-05-09 18:29:16 - Requête traitée avec succès
+
+2025-05-09 18:29:32 - Nouvelle requête reçue
+2025-05-09 18:29:32 - Données reçues: {"message":"pdf","sessionId":"user_7a7qxhwz6lg"}
+2025-05-09 18:29:32 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-09 18:29:32 - Code HTTP: 200
+2025-05-09 18:29:32 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Nos guides PDF vous permettent d'apprendre \u00e0 votre rythme. Vous pouvez les t\u00e9l\u00e9charger dans la section 'Ressources Compl\u00e9mentaires'."}]
+2025-05-09 18:29:32 - Requête traitée avec succès
+
+2025-05-09 18:30:06 - Nouvelle requête reçue
+2025-05-09 18:30:06 - Données reçues: {"message":"word","sessionId":"user_7a7qxhwz6lg"}
+2025-05-09 18:30:06 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-09 18:30:07 - Code HTTP: 200
+2025-05-09 18:30:07 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Notre cours sur Microsoft Word vous aide \u00e0 ma\u00eetriser le traitement de texte : mise en page, styles, tableaux et plus encore. Vous pouvez y acc\u00e9der via le menu 'Suite Office'."}]
+2025-05-09 18:30:07 - Requête traitée avec succès
+
+2025-05-13 09:15:47 - Nouvelle requête reçue
+2025-05-13 09:15:47 - Données reçues: {"message":"hi","sessionId":"user_7a7qxhwz6lg"}
+2025-05-13 09:15:47 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-13 09:15:50 - ERREUR cURL: Failed to connect to localhost port 5005: Connection refused
+2025-05-13 09:15:50 - Code HTTP: 0
+2025-05-15 05:22:46 - Nouvelle requête reçue
+2025-05-15 05:22:46 - Données reçues: {"message":"Hi","sessionId":"user_7a7qxhwz6lg"}
+2025-05-15 05:22:46 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-15 05:22:47 - Code HTTP: 200
+2025-05-15 05:22:47 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Notre cours sur la s\u00e9curit\u00e9 informatique vous apprend \u00e0 prot\u00e9ger vos donn\u00e9es personnelles et professionnelles. Vous pouvez y acc\u00e9der via le menu 'Environnement Digital' ou directement \u00e0 l'adresse \/securite-informatique.html."}]
+2025-05-15 05:22:47 - Requête traitée avec succès
+
+2025-05-15 05:22:53 - Nouvelle requête reçue
+2025-05-15 05:22:53 - Données reçues: {"message":"Salut","sessionId":"user_7a7qxhwz6lg"}
+2025-05-15 05:22:53 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-15 05:22:54 - Code HTTP: 200
+2025-05-15 05:22:54 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Bienvenue sur CultureDigitale ! Je suis l\u00e0 pour r\u00e9pondre \u00e0 vos questions sur la culture num\u00e9rique."}]
+2025-05-15 05:22:54 - Requête traitée avec succès
+
+2025-05-15 05:22:58 - Nouvelle requête reçue
+2025-05-15 05:22:58 - Données reçues: {"message":"word","sessionId":"user_7a7qxhwz6lg"}
+2025-05-15 05:22:58 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-15 05:22:58 - Code HTTP: 200
+2025-05-15 05:22:58 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Notre cours sur Microsoft Word vous aide \u00e0 ma\u00eetriser le traitement de texte : mise en page, styles, tableaux et plus encore. Vous pouvez y acc\u00e9der via le menu 'Suite Office'."}]
+2025-05-15 05:22:58 - Requête traitée avec succès
+
+2025-05-15 05:26:27 - Nouvelle requête reçue
+2025-05-15 05:26:27 - Données reçues: {"message":"quiz","sessionId":"user_7a7qxhwz6lg"}
+2025-05-15 05:26:27 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-15 05:26:28 - Code HTTP: 200
+2025-05-15 05:26:28 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Au revoir ! N'h\u00e9sitez pas \u00e0 revenir si vous avez d'autres questions."}]
+2025-05-15 05:26:28 - Requête traitée avec succès
+
+2025-05-15 05:26:34 - Nouvelle requête reçue
+2025-05-15 05:26:34 - Données reçues: {"message":"pdf","sessionId":"user_7a7qxhwz6lg"}
+2025-05-15 05:26:34 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-15 05:26:34 - Code HTTP: 200
+2025-05-15 05:26:34 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Nos guides PDF vous permettent d'apprendre \u00e0 votre rythme. Vous pouvez les t\u00e9l\u00e9charger dans la section 'Ressources Compl\u00e9mentaires'."}]
+2025-05-15 05:26:34 - Requête traitée avec succès
+
+2025-05-15 05:32:24 - Nouvelle requête reçue
+2025-05-15 05:32:24 - Données reçues: {"message":"bonsoir","sessionId":"user_7a7qxhwz6lg"}
+2025-05-15 05:32:24 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-15 05:32:26 - ERREUR cURL: Failed to connect to localhost port 5005: Connection refused
+2025-05-15 05:32:26 - Code HTTP: 0
+2025-05-15 05:33:00 - Nouvelle requête reçue
+2025-05-15 05:33:00 - Données reçues: {"message":"Bonsoir","sessionId":"user_7a7qxhwz6lg"}
+2025-05-15 05:33:00 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-15 05:33:03 - Code HTTP: 200
+2025-05-15 05:33:03 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"\u00c0 bient\u00f4t ! Bon apprentissage num\u00e9rique."}]
+2025-05-15 05:33:03 - Requête traitée avec succès
+
+2025-05-15 05:33:08 - Nouvelle requête reçue
+2025-05-15 05:33:08 - Données reçues: {"message":"hello","sessionId":"user_7a7qxhwz6lg"}
+2025-05-15 05:33:08 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-15 05:33:08 - Code HTTP: 200
+2025-05-15 05:33:08 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Au revoir ! N'h\u00e9sitez pas \u00e0 revenir si vous avez d'autres questions."}]
+2025-05-15 05:33:08 - Requête traitée avec succès
+
+2025-05-15 05:33:11 - Nouvelle requête reçue
+2025-05-15 05:33:11 - Données reçues: {"message":"bye","sessionId":"user_7a7qxhwz6lg"}
+2025-05-15 05:33:11 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-15 05:33:12 - Code HTTP: 200
+2025-05-15 05:33:12 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"\u00c0 bient\u00f4t ! Bon apprentissage num\u00e9rique."}]
+2025-05-15 05:33:12 - Requête traitée avec succès
+
+2025-05-15 05:33:16 - Nouvelle requête reçue
+2025-05-15 05:33:16 - Données reçues: {"message":"bonjour","sessionId":"user_7a7qxhwz6lg"}
+2025-05-15 05:33:16 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-15 05:33:16 - Code HTTP: 200
+2025-05-15 05:33:16 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Bonjour ! Je suis l'assistant de CultureDigitale. Comment puis-je vous aider aujourd'hui ?"}]
+2025-05-15 05:33:16 - Requête traitée avec succès
+
+2025-05-15 05:33:22 - Nouvelle requête reçue
+2025-05-15 05:33:22 - Données reçues: {"message":"cv","sessionId":"user_7a7qxhwz6lg"}
+2025-05-15 05:33:22 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-15 05:33:23 - Code HTTP: 200
+2025-05-15 05:33:23 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Au revoir ! N'h\u00e9sitez pas \u00e0 revenir si vous avez d'autres questions."}]
+2025-05-15 05:33:23 - Requête traitée avec succès
+
+2025-05-15 05:33:26 - Nouvelle requête reçue
+2025-05-15 05:33:26 - Données reçues: {"message":"quiz","sessionId":"user_7a7qxhwz6lg"}
+2025-05-15 05:33:26 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-15 05:33:27 - Code HTTP: 200
+2025-05-15 05:33:27 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Au revoir ! N'h\u00e9sitez pas \u00e0 revenir si vous avez d'autres questions."}]
+2025-05-15 05:33:27 - Requête traitée avec succès
+
+2025-05-15 05:33:48 - Nouvelle requête reçue
+2025-05-15 05:33:48 - Données reçues: {"message":"coucou","sessionId":"user_7a7qxhwz6lg"}
+2025-05-15 05:33:48 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-15 05:33:49 - Code HTTP: 200
+2025-05-15 05:33:49 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Bonjour ! Je suis l'assistant de CultureDigitale. Comment puis-je vous aider aujourd'hui ?"}]
+2025-05-15 05:33:49 - Requête traitée avec succès
+
+2025-05-15 05:34:12 - Nouvelle requête reçue
+2025-05-15 05:34:12 - Données reçues: {"message":"liste des cours","sessionId":"user_7a7qxhwz6lg"}
+2025-05-15 05:34:12 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-15 05:34:13 - Code HTTP: 200
+2025-05-15 05:34:13 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Nous proposons des cours sur l'environnement digital, la suite Office et des ressources compl\u00e9mentaires. Quel domaine vous int\u00e9resse particuli\u00e8rement ?"}]
+2025-05-15 05:34:13 - Requête traitée avec succès
+
+2025-05-15 05:34:29 - Nouvelle requête reçue
+2025-05-15 05:34:29 - Données reçues: {"message":"je veux en savoir plus sur la sécurité","sessionId":"user_7a7qxhwz6lg"}
+2025-05-15 05:34:29 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-15 05:34:29 - Code HTTP: 200
+2025-05-15 05:34:29 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Notre cours sur la s\u00e9curit\u00e9 informatique vous apprend \u00e0 prot\u00e9ger vos donn\u00e9es personnelles et professionnelles. Vous pouvez y acc\u00e9der via le menu 'Environnement Digital' ou directement \u00e0 l'adresse \/securite-informatique.html."}]
+2025-05-15 05:34:29 - Requête traitée avec succès
+
+2025-05-15 05:34:45 - Nouvelle requête reçue
+2025-05-15 05:34:45 - Données reçues: {"message":"tableaux Word","sessionId":"user_7a7qxhwz6lg"}
+2025-05-15 05:34:45 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-15 05:34:46 - Code HTTP: 200
+2025-05-15 05:34:46 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Notre cours sur Microsoft Word vous aide \u00e0 ma\u00eetriser le traitement de texte : mise en page, styles, tableaux et plus encore. Vous pouvez y acc\u00e9der via le menu 'Suite Office'."}]
+2025-05-15 05:34:46 - Requête traitée avec succès
+
+2025-05-15 05:34:58 - Nouvelle requête reçue
+2025-05-15 05:34:58 - Données reçues: {"message":"excel","sessionId":"user_7a7qxhwz6lg"}
+2025-05-15 05:34:58 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-15 05:34:59 - Code HTTP: 200
+2025-05-15 05:34:59 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Notre cours sur Excel vous permet d'exploiter la puissance du tableur pour analyser des donn\u00e9es et cr\u00e9er des graphiques. Vous pouvez y acc\u00e9der via le menu 'Suite Office'."}]
+2025-05-15 05:34:59 - Requête traitée avec succès
+
+2025-05-15 05:35:12 - Nouvelle requête reçue
+2025-05-15 05:35:12 - Données reçues: {"message":"merci","sessionId":"user_7a7qxhwz6lg"}
+2025-05-15 05:35:12 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-15 05:35:13 - Code HTTP: 200
+2025-05-15 05:35:13 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"De rien ! Je suis heureux d'avoir pu vous aider. N'h\u00e9sitez pas si vous avez d'autres questions."}]
+2025-05-15 05:35:13 - Requête traitée avec succès
+
+2025-05-16 18:23:19 - Nouvelle requête reçue
+2025-05-16 18:23:19 - Données reçues: {"message":"word","sessionId":"user_7a7qxhwz6lg"}
+2025-05-16 18:23:19 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-16 18:23:21 - Code HTTP: 200
+2025-05-16 18:23:21 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Notre cours sur Microsoft Word vous aide \u00e0 ma\u00eetriser le traitement de texte : mise en page, styles, tableaux et plus encore. Vous pouvez y acc\u00e9der via le menu 'Suite Office'."}]
+2025-05-16 18:23:21 - Requête traitée avec succès
+
+2025-05-16 18:27:03 - Nouvelle requête reçue
+2025-05-16 18:27:03 - Données reçues: {"message":"word","sessionId":"user_7a7qxhwz6lg"}
+2025-05-16 18:27:03 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-16 18:27:03 - Code HTTP: 200
+2025-05-16 18:27:03 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Notre cours sur Microsoft Word vous aide \u00e0 ma\u00eetriser le traitement de texte : mise en page, styles, tableaux et plus encore. Vous pouvez y acc\u00e9der via le menu 'Suite Office'."}]
+2025-05-16 18:27:03 - Requête traitée avec succès
+
+2025-05-16 18:32:02 - Nouvelle requête reçue
+2025-05-16 18:32:02 - Données reçues: {"message":"word","sessionId":"user_7a7qxhwz6lg"}
+2025-05-16 18:32:02 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-16 18:32:04 - Code HTTP: 200
+2025-05-16 18:32:04 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Notre cours sur Microsoft Word vous aide \u00e0 ma\u00eetriser le traitement de texte : mise en page, styles, tableaux et plus encore. Vous pouvez y acc\u00e9der via le menu 'Suite Office'."}]
+2025-05-16 18:32:04 - Requête traitée avec succès
+
+2025-05-16 18:36:43 - Nouvelle requête reçue
+2025-05-16 18:36:43 - Données reçues: {"message":"word","sessionId":"user_7a7qxhwz6lg"}
+2025-05-16 18:36:43 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-16 18:36:46 - Code HTTP: 200
+2025-05-16 18:36:46 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Notre cours sur Microsoft Word vous aide \u00e0 ma\u00eetriser le traitement de texte : mise en page, styles, tableaux et plus encore. Vous pouvez y acc\u00e9der via le menu 'Suite Office'."}]
+2025-05-16 18:36:46 - Requête traitée avec succès
+
+2025-05-16 18:43:38 - Nouvelle requête reçue
+2025-05-16 18:43:38 - Données reçues: {"message":"word","sessionId":"user_7a7qxhwz6lg"}
+2025-05-16 18:43:38 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-16 18:43:41 - Code HTTP: 200
+2025-05-16 18:43:41 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Notre cours sur Microsoft Word vous aide \u00e0 ma\u00eetriser le traitement de texte : mise en page, styles, tableaux et plus encore. Vous pouvez y acc\u00e9der via le menu 'Suite Office'."}]
+2025-05-16 18:43:41 - Requête traitée avec succès
+
+2025-05-16 18:48:52 - Nouvelle requête reçue
+2025-05-16 18:48:52 - Données reçues: {"message":"word","sessionId":"user_7a7qxhwz6lg"}
+2025-05-16 18:48:52 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-16 18:48:54 - Code HTTP: 200
+2025-05-16 18:48:54 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Notre cours sur Microsoft Word vous aide \u00e0 ma\u00eetriser le traitement de texte : mise en page, styles, tableaux et plus encore. Vous pouvez y acc\u00e9der via le menu 'Suite Office'."}]
+2025-05-16 18:48:54 - Requête traitée avec succès
+
+2025-05-16 18:51:58 - Nouvelle requête reçue
+2025-05-16 18:51:58 - Données reçues: {"message":"word","sessionId":"user_7a7qxhwz6lg"}
+2025-05-16 18:51:58 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-16 18:51:59 - Code HTTP: 200
+2025-05-16 18:51:59 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Notre cours sur Microsoft Word vous aide \u00e0 ma\u00eetriser le traitement de texte : mise en page, styles, tableaux et plus encore. Vous pouvez y acc\u00e9der via le menu 'Suite Office'."}]
+2025-05-16 18:51:59 - Requête traitée avec succès
+
+2025-05-16 18:59:34 - Nouvelle requête reçue
+2025-05-16 18:59:34 - Données reçues: {"message":"merci","sessionId":"user_7a7qxhwz6lg"}
+2025-05-16 18:59:34 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-16 18:59:35 - Code HTTP: 200
+2025-05-16 18:59:35 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"De rien ! Je suis heureux d'avoir pu vous aider. N'h\u00e9sitez pas si vous avez d'autres questions."}]
+2025-05-16 18:59:35 - Requête traitée avec succès
+
+2025-05-29 04:36:42 - Nouvelle requête reçue
+2025-05-29 04:36:42 - Données reçues: {"message":"HI","sessionId":"user_7a7qxhwz6lg"}
+2025-05-29 04:36:42 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-29 04:36:45 - Code HTTP: 200
+2025-05-29 04:36:45 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"\u00c0 bient\u00f4t ! Bon apprentissage num\u00e9rique."}]
+2025-05-29 04:36:45 - Requête traitée avec succès
+
+2025-05-29 04:36:50 - Nouvelle requête reçue
+2025-05-29 04:36:50 - Données reçues: {"message":"hi","sessionId":"user_7a7qxhwz6lg"}
+2025-05-29 04:36:50 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-29 04:36:50 - Code HTTP: 200
+2025-05-29 04:36:50 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Au revoir ! N'h\u00e9sitez pas \u00e0 revenir si vous avez d'autres questions."}]
+2025-05-29 04:36:50 - Requête traitée avec succès
+
+2025-05-29 04:38:02 - Nouvelle requête reçue
+2025-05-29 04:38:02 - Données reçues: {"message":"Salut","sessionId":"user_7a7qxhwz6lg"}
+2025-05-29 04:38:02 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-29 04:38:03 - Code HTTP: 200
+2025-05-29 04:38:03 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Bienvenue sur CultureDigitale ! Je suis l\u00e0 pour r\u00e9pondre \u00e0 vos questions sur la culture num\u00e9rique."}]
+2025-05-29 04:38:03 - Requête traitée avec succès
+
+2025-05-29 04:38:17 - Nouvelle requête reçue
+2025-05-29 04:38:17 - Données reçues: {"message":"Qu'est-ce que la culture digitale ?","sessionId":"user_7a7qxhwz6lg"}
+2025-05-29 04:38:17 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-29 04:38:18 - Code HTTP: 200
+2025-05-29 04:38:18 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Notre cours sur le Cloud Computing vous explique comment stocker et partager vos fichiers en toute s\u00e9curit\u00e9. Vous pouvez y acc\u00e9der via le menu 'Environnement Digital' ou directement \u00e0 l'adresse \/cloud-computing.html."}]
+2025-05-29 04:38:18 - Requête traitée avec succès
+
+2025-05-29 04:38:39 - Nouvelle requête reçue
+2025-05-29 04:38:39 - Données reçues: {"message":"culture digitale","sessionId":"user_7a7qxhwz6lg"}
+2025-05-29 04:38:39 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-29 04:38:40 - Code HTTP: 200
+2025-05-29 04:38:40 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Notre cours sur la s\u00e9curit\u00e9 informatique vous apprend \u00e0 prot\u00e9ger vos donn\u00e9es personnelles et professionnelles. Vous pouvez y acc\u00e9der via le menu 'Environnement Digital' ou directement \u00e0 l'adresse \/securite-informatique.html."}]
+2025-05-29 04:38:40 - Requête traitée avec succès
+
+2025-05-29 04:57:53 - Nouvelle requête reçue
+2025-05-29 04:57:53 - Données reçues: {"message":"Salut","sessionId":"user_7a7qxhwz6lg"}
+2025-05-29 04:57:53 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-29 04:57:54 - Code HTTP: 200
+2025-05-29 04:57:54 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Bonjour ! Je suis l'assistant de CultureDigitale. Comment puis-je vous aider aujourd'hui ?"}]
+2025-05-29 04:57:54 - Requête traitée avec succès
+
+2025-05-29 04:58:00 - Nouvelle requête reçue
+2025-05-29 04:58:00 - Données reçues: {"message":"Qu'est-ce que la culture digitale ?","sessionId":"user_7a7qxhwz6lg"}
+2025-05-29 04:58:00 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-29 04:58:01 - Code HTTP: 200
+2025-05-29 04:58:01 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Notre cours sur le Cloud Computing vous explique comment stocker et partager vos fichiers en toute s\u00e9curit\u00e9. Vous pouvez y acc\u00e9der via le menu 'Environnement Digital' ou directement \u00e0 l'adresse \/cloud-computing.html."}]
+2025-05-29 04:58:01 - Requête traitée avec succès
+
+2025-05-29 04:58:15 - Nouvelle requête reçue
+2025-05-29 04:58:15 - Données reçues: {"message":"Comment passer un quiz ?","sessionId":"user_7a7qxhwz6lg"}
+2025-05-29 04:58:15 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-29 04:58:15 - Code HTTP: 200
+2025-05-29 04:58:15 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Notre cours sur la s\u00e9curit\u00e9 informatique vous apprend \u00e0 prot\u00e9ger vos donn\u00e9es personnelles et professionnelles. Vous pouvez y acc\u00e9der via le menu 'Environnement Digital' ou directement \u00e0 l'adresse \/securite-informatique.html."}]
+2025-05-29 04:58:15 - Requête traitée avec succès
+
+2025-05-29 04:58:26 - Nouvelle requête reçue
+2025-05-29 04:58:26 - Données reçues: {"message":"Où sont les vidéos ?","sessionId":"user_7a7qxhwz6lg"}
+2025-05-29 04:58:26 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-29 04:58:27 - Code HTTP: 200
+2025-05-29 04:58:27 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Nos tutoriels vid\u00e9o vous offrent un apprentissage visuel pas \u00e0 pas. Vous pouvez les consulter dans la section 'Ressources Compl\u00e9mentaires'."}]
+2025-05-29 04:58:27 - Requête traitée avec succès
+
+2025-05-29 04:58:34 - Nouvelle requête reçue
+2025-05-29 04:58:34 - Données reçues: {"message":"culture","sessionId":"user_7a7qxhwz6lg"}
+2025-05-29 04:58:34 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-29 04:58:35 - Code HTTP: 200
+2025-05-29 04:58:35 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Notre cours sur la s\u00e9curit\u00e9 informatique vous apprend \u00e0 prot\u00e9ger vos donn\u00e9es personnelles et professionnelles. Vous pouvez y acc\u00e9der via le menu 'Environnement Digital' ou directement \u00e0 l'adresse \/securite-informatique.html."}]
+2025-05-29 04:58:35 - Requête traitée avec succès
+
+2025-05-29 04:59:44 - Nouvelle requête reçue
+2025-05-29 04:59:44 - Données reçues: {"message":"pdf","sessionId":"user_7a7qxhwz6lg"}
+2025-05-29 04:59:44 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-29 04:59:44 - Code HTTP: 200
+2025-05-29 04:59:44 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Nos guides PDF vous permettent d'apprendre \u00e0 votre rythme. Vous pouvez les t\u00e9l\u00e9charger dans la section 'Ressources Compl\u00e9mentaires'."}]
+2025-05-29 04:59:44 - Requête traitée avec succès
+
+2025-05-29 04:59:54 - Nouvelle requête reçue
+2025-05-29 04:59:54 - Données reçues: {"message":"word","sessionId":"user_7a7qxhwz6lg"}
+2025-05-29 04:59:54 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-29 04:59:54 - Code HTTP: 200
+2025-05-29 04:59:54 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Notre cours sur Microsoft Word vous aide \u00e0 ma\u00eetriser le traitement de texte : mise en page, styles, tableaux et plus encore. Vous pouvez y acc\u00e9der via le menu 'Suite Office'."}]
+2025-05-29 04:59:54 - Requête traitée avec succès
+
+2025-05-29 05:00:02 - Nouvelle requête reçue
+2025-05-29 05:00:02 - Données reçues: {"message":"excem","sessionId":"user_7a7qxhwz6lg"}
+2025-05-29 05:00:02 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-29 05:00:02 - Code HTTP: 200
+2025-05-29 05:00:02 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Notre cours sur Excel vous permet d'exploiter la puissance du tableur pour analyser des donn\u00e9es et cr\u00e9er des graphiques. Vous pouvez y acc\u00e9der via le menu 'Suite Office'."}]
+2025-05-29 05:00:02 - Requête traitée avec succès
+
+2025-05-29 05:24:20 - Nouvelle requête reçue
+2025-05-29 05:24:20 - Données reçues: {"message":"Aide-moi","sessionId":"user_7a7qxhwz6lg"}
+2025-05-29 05:24:20 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-29 05:24:22 - Code HTTP: 200
+2025-05-29 05:24:22 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Je peux vous aider sur diff\u00e9rents sujets comme la s\u00e9curit\u00e9 informatique, le cloud computing, la gestion des fichiers, ou les logiciels de la suite Office. Que souhaitez-vous d\u00e9couvrir ?"}]
+2025-05-29 05:24:22 - Requête traitée avec succès
+
+2025-05-29 05:24:34 - Nouvelle requête reçue
+2025-05-29 05:24:34 - Données reçues: {"message":"C'est quoi la culture digitale ?","sessionId":"user_7a7qxhwz6lg"}
+2025-05-29 05:24:34 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-29 05:24:34 - Code HTTP: 200
+2025-05-29 05:24:34 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Notre cours sur la s\u00e9curit\u00e9 informatique vous apprend \u00e0 prot\u00e9ger vos donn\u00e9es personnelles et professionnelles. Vous pouvez y acc\u00e9der via le menu 'Environnement Digital' ou directement \u00e0 l'adresse \/securite-informatique.html."}]
+2025-05-29 05:24:34 - Requête traitée avec succès
+
+2025-05-29 05:25:17 - Nouvelle requête reçue
+2025-05-29 05:25:17 - Données reçues: {"message":"Où sont les cours ?","sessionId":"user_7a7qxhwz6lg"}
+2025-05-29 05:25:17 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-29 05:25:18 - Code HTTP: 200
+2025-05-29 05:25:18 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Nous proposons des cours sur l'environnement digital, la suite Office et des ressources compl\u00e9mentaires. Quel domaine vous int\u00e9resse particuli\u00e8rement ?"}]
+2025-05-29 05:25:18 - Requête traitée avec succès
+
+2025-05-29 05:25:29 - Nouvelle requête reçue
+2025-05-29 05:25:29 - Données reçues: {"message":"suite Office","sessionId":"user_7a7qxhwz6lg"}
+2025-05-29 05:25:29 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-29 05:25:29 - Code HTTP: 200
+2025-05-29 05:25:29 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Notre cours sur la s\u00e9curit\u00e9 informatique vous apprend \u00e0 prot\u00e9ger vos donn\u00e9es personnelles et professionnelles. Vous pouvez y acc\u00e9der via le menu 'Environnement Digital' ou directement \u00e0 l'adresse \/securite-informatique.html."}]
+2025-05-29 05:25:29 - Requête traitée avec succès
+
+2025-05-29 05:25:48 - Nouvelle requête reçue
+2025-05-29 05:25:48 - Données reçues: {"message":"Je veux faire un quiz","sessionId":"user_7a7qxhwz6lg"}
+2025-05-29 05:25:48 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-29 05:25:48 - Code HTTP: 200
+2025-05-29 05:25:48 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Nous proposons des cours sur l'environnement digital, la suite Office et des ressources compl\u00e9mentaires. Quel domaine vous int\u00e9resse particuli\u00e8rement ?"}]
+2025-05-29 05:25:48 - Requête traitée avec succès
+
+2025-05-29 05:26:07 - Nouvelle requête reçue
+2025-05-29 05:26:07 - Données reçues: {"message":"la culture digitale ?","sessionId":"user_7a7qxhwz6lg"}
+2025-05-29 05:26:07 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-29 05:26:07 - Code HTTP: 200
+2025-05-29 05:26:07 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Notre cours sur la s\u00e9curit\u00e9 informatique vous apprend \u00e0 prot\u00e9ger vos donn\u00e9es personnelles et professionnelles. Vous pouvez y acc\u00e9der via le menu 'Environnement Digital' ou directement \u00e0 l'adresse \/securite-informatique.html."}]
+2025-05-29 05:26:07 - Requête traitée avec succès
+
+2025-05-29 05:42:05 - Nouvelle requête reçue
+2025-05-29 05:42:05 - Données reçues: {"message":"Salut","sessionId":"user_7a7qxhwz6lg"}
+2025-05-29 05:42:05 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-29 05:42:07 - Code HTTP: 200
+2025-05-29 05:42:07 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Bonjour ! Je suis l'assistant de CultureDigitale. Comment puis-je vous aider aujourd'hui ?"}]
+2025-05-29 05:42:07 - Requête traitée avec succès
+
+2025-05-29 05:42:22 - Nouvelle requête reçue
+2025-05-29 05:42:22 - Données reçues: {"message":"C'est quoi la culture digitale ?","sessionId":"user_7a7qxhwz6lg"}
+2025-05-29 05:42:22 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-29 05:42:22 - Code HTTP: 200
+2025-05-29 05:42:22 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Notre cours sur la s\u00e9curit\u00e9 informatique vous apprend \u00e0 prot\u00e9ger vos donn\u00e9es personnelles et professionnelles. Vous pouvez y acc\u00e9der via le menu 'Environnement Digital' ou directement \u00e0 l'adresse \/securite-informatique.html."}]
+2025-05-29 05:42:22 - Requête traitée avec succès
+
+2025-05-29 06:45:58 - Nouvelle requête reçue
+2025-05-29 06:45:58 - Données reçues: {"message":"bonjour","sessionId":"user_7a7qxhwz6lg"}
+2025-05-29 06:45:58 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-29 06:45:59 - Code HTTP: 200
+2025-05-29 06:45:59 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Bienvenue sur Culture Digitale ! Je suis l\u00e0 pour vous guider. Que souhaitez-vous faire ?"}]
+2025-05-29 06:45:59 - Requête traitée avec succès
+
+2025-05-29 06:46:13 - Nouvelle requête reçue
+2025-05-29 06:46:13 - Données reçues: {"message":"c'est quoi la culture digitale","sessionId":"user_7a7qxhwz6lg"}
+2025-05-29 06:46:13 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-29 06:46:13 - Code HTTP: 200
+2025-05-29 06:46:13 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"La culture digitale d\u00e9signe l'ensemble des connaissances, comp\u00e9tences et usages li\u00e9s au num\u00e9rique et \u00e0 Internet dans la soci\u00e9t\u00e9 actuelle. Elle inclut la ma\u00eetrise des outils num\u00e9riques, la compr\u00e9hension des enjeux du digital, et l'adaptation aux nouvelles technologies."}]
+2025-05-29 06:46:13 - Requête traitée avec succès
+
+2025-05-29 06:46:30 - Nouvelle requête reçue
+2025-05-29 06:46:30 - Données reçues: {"message":"J’ai besoin d’aide, s’il te plaît.","sessionId":"user_7a7qxhwz6lg"}
+2025-05-29 06:46:30 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-29 06:46:30 - Code HTTP: 200
+2025-05-29 06:46:30 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Je peux vous aider \u00e0 naviguer sur Culture Digitale ! Je peux vous renseigner sur nos cours, quiz, vid\u00e9os, e-books, TDs, et vous guider dans l'utilisation de la plateforme. Que souhaitez-vous savoir ?"}]
+2025-05-29 06:46:30 - Requête traitée avec succès
+
+2025-05-29 06:46:53 - Nouvelle requête reçue
+2025-05-29 06:46:53 - Données reçues: {"message":"Donne-moi des tutoriels vidéo.","sessionId":"user_7a7qxhwz6lg"}
+2025-05-29 06:46:53 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-29 06:46:54 - Code HTTP: 200
+2025-05-29 06:46:54 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"La section 'Vid\u00e9os' contient tous nos tutoriels et cours film\u00e9s. Vous pouvez les visionner directement sur la plateforme."}]
+2025-05-29 06:46:54 - Requête traitée avec succès
+
+2025-05-29 06:47:08 - Nouvelle requête reçue
+2025-05-29 06:47:08 - Données reçues: {"message":"Merci beaucoup !","sessionId":"user_7a7qxhwz6lg"}
+2025-05-29 06:47:08 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-29 06:47:08 - Code HTTP: 200
+2025-05-29 06:47:08 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"De rien ! N'h\u00e9sitez pas si vous avez d'autres questions."}]
+2025-05-29 06:47:08 - Requête traitée avec succès
+
+2025-05-29 06:47:17 - Nouvelle requête reçue
+2025-05-29 06:47:17 - Données reçues: {"message":"Au revoir !","sessionId":"user_7a7qxhwz6lg"}
+2025-05-29 06:47:17 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-29 06:47:17 - Code HTTP: 200
+2025-05-29 06:47:17 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Au revoir ! N'h\u00e9sitez pas \u00e0 revenir si vous avez d'autres questions."}]
+2025-05-29 06:47:17 - Requête traitée avec succès
+
+2025-05-31 21:47:01 - Nouvelle requête reçue
+2025-05-31 21:47:01 - Données reçues: {"message":"HI","sessionId":"user_7a7qxhwz6lg"}
+2025-05-31 21:47:01 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-31 21:47:02 - Code HTTP: 200
+2025-05-31 21:47:02 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Bonjour ! Je suis l'assistant de Culture Digitale. Comment puis-je vous aider aujourd'hui ?"}]
+2025-05-31 21:47:02 - Requête traitée avec succès
+
+2025-05-31 21:47:15 - Nouvelle requête reçue
+2025-05-31 21:47:15 - Données reçues: {"message":"C'est quoi la culture digitale","sessionId":"user_7a7qxhwz6lg"}
+2025-05-31 21:47:15 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-31 21:47:15 - Code HTTP: 200
+2025-05-31 21:47:15 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"La culture digitale d\u00e9signe l'ensemble des connaissances, comp\u00e9tences et usages li\u00e9s au num\u00e9rique et \u00e0 Internet dans la soci\u00e9t\u00e9 actuelle. Elle inclut la ma\u00eetrise des outils num\u00e9riques, la compr\u00e9hension des enjeux du digital, et l'adaptation aux nouvelles technologies."}]
+2025-05-31 21:47:15 - Requête traitée avec succès
+
+2025-05-31 21:47:19 - Nouvelle requête reçue
+2025-05-31 21:47:19 - Données reçues: {"message":"merci","sessionId":"user_7a7qxhwz6lg"}
+2025-05-31 21:47:19 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-31 21:47:19 - Code HTTP: 200
+2025-05-31 21:47:19 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Je suis l\u00e0 pour vous aider ! Avez-vous besoin d'autre chose ?"}]
+2025-05-31 21:47:19 - Requête traitée avec succès
+
+2025-05-31 21:47:23 - Nouvelle requête reçue
+2025-05-31 21:47:23 - Données reçues: {"message":"ni","sessionId":"user_7a7qxhwz6lg"}
+2025-05-31 21:47:23 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-05-31 21:47:23 - Code HTTP: 200
+2025-05-31 21:47:23 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Bienvenue sur Culture Digitale ! Je suis l\u00e0 pour vous guider. Que souhaitez-vous faire ?"}]
+2025-05-31 21:47:23 - Requête traitée avec succès
+
+2025-06-01 01:53:23 - Nouvelle requête reçue
+2025-06-01 01:53:23 - Données reçues: {"message":"Bonjour","sessionId":"user_7a7qxhwz6lg"}
+2025-06-01 01:53:23 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-06-01 01:53:34 - ERREUR cURL: Operation timed out after 10002 milliseconds with 0 bytes received
+2025-06-01 01:53:34 - Code HTTP: 0
+2025-06-01 01:58:30 - Nouvelle requête reçue
+2025-06-01 01:58:30 - Données reçues: {"message":"Bonjour","sessionId":"user_7a7qxhwz6lg"}
+2025-06-01 01:58:30 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-06-01 01:58:31 - Code HTTP: 200
+2025-06-01 01:58:31 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Bonjour ! Je suis l'assistant de Culture Digitale. Comment puis-je vous aider aujourd'hui ?"}]
+2025-06-01 01:58:31 - Requête traitée avec succès
+
+2025-06-01 01:58:41 - Nouvelle requête reçue
+2025-06-01 01:58:41 - Données reçues: {"message":"peux-tu expliquer la culture digitale ?","sessionId":"user_7a7qxhwz6lg"}
+2025-06-01 01:58:41 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-06-01 01:58:42 - Code HTTP: 200
+2025-06-01 01:58:42 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"La culture digitale d\u00e9signe l'ensemble des connaissances, comp\u00e9tences et usages li\u00e9s au num\u00e9rique et \u00e0 Internet dans la soci\u00e9t\u00e9 actuelle. Elle inclut la ma\u00eetrise des outils num\u00e9riques, la compr\u00e9hension des enjeux du digital, et l'adaptation aux nouvelles technologies."}]
+2025-06-01 01:58:42 - Requête traitée avec succès
+
+2025-06-01 01:58:47 - Nouvelle requête reçue
+2025-06-01 01:58:47 - Données reçues: {"message":"où sont les quiz ?","sessionId":"user_7a7qxhwz6lg"}
+2025-06-01 01:58:47 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-06-01 01:58:48 - Code HTTP: 200
+2025-06-01 01:58:48 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Les quiz sont disponibles pour tester vos connaissances. Vous pouvez y acc\u00e9der apr\u00e8s chaque cours ou directement depuis la section 'Quiz'. Vos r\u00e9sultats sont enregistr\u00e9s dans votre profil."}]
+2025-06-01 01:58:48 - Requête traitée avec succès
+
+2025-06-01 01:58:52 - Nouvelle requête reçue
+2025-06-01 01:58:52 - Données reçues: {"message":"Merci","sessionId":"user_7a7qxhwz6lg"}
+2025-06-01 01:58:52 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-06-01 01:58:52 - Code HTTP: 200
+2025-06-01 01:58:52 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"De rien ! N'h\u00e9sitez pas si vous avez d'autres questions."}]
+2025-06-01 01:58:52 - Requête traitée avec succès
+
+2025-06-01 02:12:58 - Nouvelle requête reçue
+2025-06-01 02:12:58 - Données reçues: {"message":"Bonjour","sessionId":"user_7a7qxhwz6lg"}
+2025-06-01 02:12:58 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-06-01 02:12:58 - Code HTTP: 200
+2025-06-01 02:12:58 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Bonjour ! Je suis l'assistant de Culture Digitale. Comment puis-je vous aider aujourd'hui ?"}]
+2025-06-01 02:12:58 - Requête traitée avec succès
+
+2025-06-01 02:13:04 - Nouvelle requête reçue
+2025-06-01 02:13:04 - Données reçues: {"message":"peux-tu expliquer la culture digitale ?","sessionId":"user_7a7qxhwz6lg"}
+2025-06-01 02:13:04 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-06-01 02:13:04 - Code HTTP: 200
+2025-06-01 02:13:04 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"La culture digitale d\u00e9signe l'ensemble des connaissances, comp\u00e9tences et usages li\u00e9s au num\u00e9rique et \u00e0 Internet dans la soci\u00e9t\u00e9 actuelle. Elle inclut la ma\u00eetrise des outils num\u00e9riques, la compr\u00e9hension des enjeux du digital, et l'adaptation aux nouvelles technologies."}]
+2025-06-01 02:13:04 - Requête traitée avec succès
+
+2025-06-01 02:13:09 - Nouvelle requête reçue
+2025-06-01 02:13:09 - Données reçues: {"message":"où sont les quiz ?","sessionId":"user_7a7qxhwz6lg"}
+2025-06-01 02:13:09 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-06-01 02:13:09 - Code HTTP: 200
+2025-06-01 02:13:09 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Les quiz sont disponibles pour tester vos connaissances. Vous pouvez y acc\u00e9der apr\u00e8s chaque cours ou directement depuis la section 'Quiz'. Vos r\u00e9sultats sont enregistr\u00e9s dans votre profil."}]
+2025-06-01 02:13:09 - Requête traitée avec succès
+
+2025-06-01 02:13:16 - Nouvelle requête reçue
+2025-06-01 02:13:16 - Données reçues: {"message":"Merci","sessionId":"user_7a7qxhwz6lg"}
+2025-06-01 02:13:16 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-06-01 02:13:16 - Code HTTP: 200
+2025-06-01 02:13:16 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"De rien ! N'h\u00e9sitez pas si vous avez d'autres questions."}]
+2025-06-01 02:13:16 - Requête traitée avec succès
+
+2025-06-01 02:49:38 - Nouvelle requête reçue
+2025-06-01 02:49:38 - Données reçues: {"message":"Bonjour","sessionId":"user_7a7qxhwz6lg"}
+2025-06-01 02:49:38 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-06-01 02:49:48 - ERREUR cURL: Operation timed out after 10004 milliseconds with 0 bytes received
+2025-06-01 02:49:48 - Code HTTP: 0
+2025-06-01 02:53:46 - Nouvelle requête reçue
+2025-06-01 02:53:46 - Données reçues: {"message":"Bonjour","sessionId":"user_7a7qxhwz6lg"}
+2025-06-01 02:53:46 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-06-01 02:53:48 - Code HTTP: 200
+2025-06-01 02:53:48 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Bonjour ! Je suis l'assistant de Culture Digitale. Comment puis-je vous aider aujourd'hui ?"}]
+2025-06-01 02:53:48 - Requête traitée avec succès
+
+2025-06-01 02:57:11 - Nouvelle requête reçue
+2025-06-01 02:57:11 - Données reçues: {"message":"Bonjour","sessionId":"user_7a7qxhwz6lg"}
+2025-06-01 02:57:11 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-06-01 02:57:11 - Code HTTP: 200
+2025-06-01 02:57:11 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Bonjour ! Je suis l'assistant de Culture Digitale. Comment puis-je vous aider aujourd'hui ?"}]
+2025-06-01 02:57:11 - Requête traitée avec succès
+
+2025-06-01 02:57:26 - Nouvelle requête reçue
+2025-06-01 02:57:26 - Données reçues: {"message":"c'est la culture digitale","sessionId":"user_7a7qxhwz6lg"}
+2025-06-01 02:57:26 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-06-01 02:57:26 - Code HTTP: 200
+2025-06-01 02:57:26 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"La culture digitale d\u00e9signe l'ensemble des connaissances, comp\u00e9tences et usages li\u00e9s au num\u00e9rique et \u00e0 Internet dans la soci\u00e9t\u00e9 actuelle. Elle inclut la ma\u00eetrise des outils num\u00e9riques, la compr\u00e9hension des enjeux du digital, et l'adaptation aux nouvelles technologies."}]
+2025-06-01 02:57:26 - Requête traitée avec succès
+
+2025-06-01 02:57:44 - Nouvelle requête reçue
+2025-06-01 02:57:44 - Données reçues: {"message":"ou sont les quiz?","sessionId":"user_7a7qxhwz6lg"}
+2025-06-01 02:57:44 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-06-01 02:57:44 - Code HTTP: 200
+2025-06-01 02:57:44 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Nous proposons des quiz interactifs pour \u00e9valuer votre progression. Connectez-vous et acc\u00e9dez \u00e0 la section 'Quiz' pour commencer."}]
+2025-06-01 02:57:44 - Requête traitée avec succès
+
+2025-06-01 02:57:49 - Nouvelle requête reçue
+2025-06-01 02:57:49 - Données reçues: {"message":"Merci","sessionId":"user_7a7qxhwz6lg"}
+2025-06-01 02:57:49 - Tentative de connexion à: http://localhost:5005/webhooks/rest/webhook
+2025-06-01 02:57:49 - Code HTTP: 200
+2025-06-01 02:57:49 - Réponse: [{"recipient_id":"user_7a7qxhwz6lg","text":"Je suis l\u00e0 pour vous aider ! Avez-vous besoin d'autre chose ?"}]
+2025-06-01 02:57:49 - Requête traitée avec succès
+

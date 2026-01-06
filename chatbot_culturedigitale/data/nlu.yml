@@ -1,0 +1,415 @@
+version: "3.1"
+
+nlu:
+  - intent: salutation
+    examples: |
+      - bonjour
+      - salut
+      - hello
+      - bonsoir
+      - hey
+      - coucou
+      - bonjour à vous
+      - salutations
+      - bon matin
+      - salut tout le monde
+
+  - intent: au_revoir
+    examples: |
+      - au revoir
+      - à bientôt
+      - bye
+      - à plus tard
+      - bonne journée
+      - merci au revoir
+      - à la prochaine
+
+  - intent: merci
+    examples: |
+      - merci
+      - merci beaucoup
+      - je vous remercie
+      - c'est gentil
+      - merci de votre aide
+      - je vous suis reconnaissant
+      - parfait, merci
+      - super, merci
+      - je vous suis très reconnaissant
+      - je vous remercie sincèrement
+
+  - intent: question_cours
+    examples: |
+      - quels cours proposez-vous ?
+      - je cherche des cours
+      - montrez-moi les cours disponibles
+      - liste des cours
+      - cours disponibles
+      - quelles formations proposez-vous ?
+      - je veux apprendre la culture digitale
+      - où sont les cours ?
+      - accéder aux cours
+      - voir les formations
+
+  - intent: securite_informatique
+    examples: |
+      - parlez-moi de la sécurité informatique
+      - comment protéger mes données ?
+      - je veux en savoir plus sur la sécurité
+      - informations sur la cybersécurité
+      - protection des données personnelles
+      - comment éviter les virus ?
+      - sécuriser mon ordinateur
+      - protection contre les hackers
+
+  - intent: cloud_computing
+    examples: |
+      - qu'est-ce que le cloud computing ?
+      - comment utiliser le cloud ?
+      - stockage en ligne
+      - partage de fichiers dans le cloud
+      - services cloud
+      - dropbox, google drive et onedrive
+      - stockage à distance
+      - informatique en nuage
+
+  - intent: gestion_fichiers
+    examples: |
+      - comment organiser mes fichiers ?
+      - gestion des dossiers
+      - classement des documents
+      - organisation des fichiers
+      - explorateur de fichiers
+      - ranger mes documents
+      - structure de dossiers
+      - hiérarchie des fichiers
+
+  - intent: microsoft_word
+    examples: |
+      - apprendre à utiliser Word
+      - cours sur Microsoft Word
+      - traitement de texte
+      - mise en page Word
+      - comment faire un document Word
+      - styles dans Word
+      - tableaux Word
+      - formatage de texte
+
+  - intent: microsoft_excel
+    examples: |
+      - apprendre Excel
+      - tableur Microsoft
+      - analyser des données avec Excel
+      - créer des graphiques Excel
+      - formules Excel
+      - tableaux croisés dynamiques
+      - fonctions Excel
+      - calculs automatiques
+
+  - intent: microsoft_powerpoint
+    examples: |
+      - créer des présentations
+      - apprendre PowerPoint
+      - diapositives professionnelles
+      - animations PowerPoint
+      - présentation slideshow
+      - templates PowerPoint
+      - conception de diaporama
+      - transitions de diapositive
+
+  - intent: ressources_pdf
+    examples: |
+      - où trouver les PDF ?
+      - guides téléchargeables
+      - documents PDF
+      - ressources à télécharger
+      - manuels PDF
+      - guides détaillés
+      - documentation téléchargeable
+      - supports de cours en PDF
+
+  - intent: tutoriels_video
+    examples: |
+      - vidéos d'apprentissage
+      - tutoriels en vidéo
+      - où voir les vidéos ?
+      - contenu vidéo
+      - formation en vidéo
+      - apprendre en regardant
+      - support visuel
+      - démonstrations vidéo
+
+  - intent: exercices_pratiques
+    examples: |
+      - où sont les exercices ?
+      - pratiquer mes compétences
+      - exercices à faire
+      - mise en pratique
+      - travaux dirigés
+      - ateliers pratiques
+      - s'entraîner
+      - exercices guidés
+
+  - intent: recommandation_cours
+    examples: |
+      - quels cours me recommandes-tu ?
+      - peux-tu me conseiller un cours ?
+      - as-tu une recommandation de cours ?
+      - quel cours est utile pour débuter ?
+      - je cherche un cours intéressant, des idées ?
+
+  - intent: recherche_cours
+    examples: |
+      - je cherche un cours sur [excel](search_term)
+      - avez-vous un cours sur [Word](search_term) ?
+      - montre-moi un cours sur [PowerPoint](search_term)
+      - je veux apprendre [la cybersécurité](search_term)
+      - propose-moi un cours sur [le cloud](search_term)
+      - je veux trouver un cours sur les fichiers
+      - cherche-moi un cours sur les dossiers
+      - je cherche un cours sur le numérique
+      - je veux un cours sur [les fichiers](search_term)
+      - trouve-moi un cours sur [la cybersécurité](search_term)
+      - j'aimerais apprendre [le codage web](search_term)
+
+  - intent: demander_quiz
+    examples: |
+      - je veux faire un quiz
+      - où sont les quiz ?
+      - tester mes connaissances
+      - faire une évaluation
+      - quiz disponibles
+      - commencer un test
+      - accéder aux quiz
+      - évaluer mon niveau
+      - quiz culture digitale
+      - tests disponibles
+      - comment passer un quiz ?
+      - où puis-je trouver les quiz ?
+      - où est la section quiz ?
+
+  - intent: demander_ebooks
+    examples: |
+      - avez-vous des ebooks ?
+      - où trouver les ebooks ?
+      - je cherche des livres numériques
+      - documentation disponible
+      - télécharger des ebooks
+      - accès aux ebooks
+      - livres électroniques
+      - ressources à télécharger
+      - documents pdf
+      - bibliothèque numérique
+
+  - intent: demander_videos
+    examples: |
+      - où sont les vidéos ?
+      - je veux regarder des vidéos
+      - contenu vidéo disponible
+      - tutoriels vidéo
+      - accéder aux vidéos
+      - voir les vidéos de formation
+      - ressources vidéo
+      - cours en vidéo
+      - vidéos pédagogiques
+      - où puis-je regarder des vidéos ?
+      - comment accéder aux vidéos ?
+
+  - intent: demander_tds
+    examples: |
+      - où sont les TD ?
+      - accéder aux travaux dirigés
+      - exercices pratiques
+      - je veux faire des exercices
+      - TD disponibles
+      - travaux pratiques
+      - pratiquer les concepts
+      - exercices à faire
+      - TD culture digitale
+
+  - intent: demander_aide_navigation
+    examples: |
+      - comment naviguer sur le site ?
+      - je suis perdu
+      - aide à la navigation
+      - guide du site
+      - comment ça marche ?
+      - où trouver les ressources ?
+      - comment utiliser le site ?
+      - besoin d'aide pour naviguer
+      - plan du site
+      - guide d'utilisation
+
+  - intent: demander_thematiques
+    examples: |
+      - quels sujets sont traités ?
+      - thèmes abordés
+      - contenu des cours
+      - programme de formation
+      - sujets disponibles
+      - thématiques culture digitale
+      - que peut-on apprendre ?
+      - domaines couverts
+      - programme pédagogique
+
+  - intent: recherche_avancee
+    examples: |
+      - recherche par thème
+      - filtrer les cours
+      - recherche par niveau
+      - trouver des ressources spécifiques
+      - recherche personnalisée
+      - options de recherche
+      - filtres avancés
+      - recherche détaillée
+
+  - intent: demander_nouveautes
+    examples: |
+      - nouveaux cours disponibles
+      - dernières mises à jour
+      - récentes formations
+      - nouveautés du site
+      - nouvelles ressources
+      - actualités formation
+      - derniers contenus
+      - mises à jour récentes
+
+  - intent: demander_connexion
+    examples: |
+      - comment se connecter ?
+      - problème de connexion
+      - connexion au compte
+      - se logger
+      - accéder à mon compte
+      - identifiants perdus
+      - mot de passe oublié
+      - problème d'authentification
+      - login
+      - je ne peux pas me connecter
+      - problème d'accès
+      - impossible de se connecter
+      - erreur de connexion
+      - problème d'identification
+
+  - intent: demande_aide
+    examples: |
+      - aide-moi
+      - j'ai besoin d'aide
+      - que peux-tu faire ?
+      - quelles sont tes fonctionnalités ?
+      - comment m'aides-tu ?
+      - à quoi sers-tu ?
+      - montre-moi ce que tu sais faire
+      - quels sujets connais-tu ?
+      - je ne comprends pas
+      - je ne sais pas quoi faire
+      - j'ai besoin d'assistance
+      - je suis bloqué
+      - j'ai besoin d'aide technique
+      - je ne trouve pas
+      - je ne sais pas comment faire
+      - je ne comprends pas comment ça marche
+
+  - intent: demander_inscription
+    examples: |
+      - comment s'inscrire ?
+      - créer un compte
+      - procédure d'inscription
+      - je veux m'inscrire
+      - devenir membre
+      - création de compte
+      - s'enregistrer
+      - formulaire d'inscription
+      - rejoindre la plateforme
+      - je veux créer un compte
+      - comment créer un compte ?
+      - je veux m'inscrire sur le site
+      - je veux créer un profil
+      - je veux m'inscrire pour les cours
+
+  - intent: demande_assistance_technique
+    examples: |
+      - j'ai un problème technique
+      - le site ne fonctionne pas
+      - je rencontre un bug
+      - erreur technique
+      - problème d'affichage
+      - le site est lent
+      - je ne peux pas accéder
+      - problème de chargement
+      - le site est en panne
+      - je ne peux pas utiliser le site
+      - problème de performance
+      - le site plante
+      - erreur 404
+      - erreur serveur
+      - problème de connexion internet
+
+  - intent: demande_soutien_pedagogique
+    examples: |
+      - j'ai besoin d'aide pour comprendre
+      - je ne comprends pas le cours
+      - j'ai des difficultés
+      - je ne vois pas comment faire
+      - j'ai besoin d'explications
+      - je ne comprends pas le concept
+      - j'ai besoin d'un exemple
+      - je ne vois pas le lien
+      - j'ai besoin d'être guidé
+      - je ne vois pas la solution
+      - j'ai besoin d'un tutoriel
+      - je ne sais pas par où commencer
+      - j'ai besoin d'un conseil
+      - j'ai besoin d'aide pour progresser
+
+  - intent: demande_recommandation_personnalisee
+    examples: |
+      - quel cours me conviendrait ?
+      - quelles ressources me sont utiles ?
+      - quelles formations m'intéressent ?
+      - quelles compétences devrais-je développer ?
+      - quelles ressources me seront utiles ?
+      - quelles formations me sont recommandées ?
+      - quelles compétences me manquent ?
+      - quelles ressources m'aideront ?
+      - quelles formations me seront utiles ?
+      - quelles compétences devrais-je acquérir ?
+      - quelles ressources me seront bénéfiques ?
+      - quelles formations me seront bénéfiques ?
+      - quelles compétences me manquent pour progresser ?
+      - quelles ressources me seront utiles pour apprendre ?
+      - quelles formations me seront utiles pour progresser ?
+
+  - intent: ask_culture_digitale
+    examples: |
+      - qu'est-ce que la culture digitale ?
+      - c'est quoi la culture digitale ?
+      - peux-tu expliquer la culture digitale ?
+      - que signifie culture digitale ?
+      - que veux dire culture digitale ?
+      - explique-moi la culture digitale
+      - définition de la culture digitale
+      - qu'est-ce que le digital ?
+      - peux-tu m'expliquer la culture numérique ?
+      - définition culture digitale
+      - c'est quoi culture digitale
+      - qu est ce que la culture digitale
+      - culture digitale définition
+      - expliquer culture digitale
+      - que veut dire culture digitale
+      - culture digitale c'est quoi
+      - culture numérique définition
+      - qu'entend-on par culture digitale
+      - culture digitale signification
+      - comprendre la culture digitale
+      - culture digitale explication
+      - définir culture digitale
+      - sens de culture digitale
+      - culture digitale ça veut dire quoi
+      - peux tu définir culture digitale
+
+  - intent: ask_profile
+    examples: |
+      - où puis-je voir mes informations ?
+      - comment modifier mon profil ?
+      - je veux voir mon compte
+      - où sont mes informations personnelles ?

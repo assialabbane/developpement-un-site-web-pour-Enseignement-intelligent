@@ -1,0 +1,182 @@
+version: "3.1"
+
+stories:
+
+- story: salutation et information cours
+  steps:
+  - intent: salutation
+  - action: utter_salutation
+  - intent: question_cours
+  - action: utter_question_cours
+
+- story: salutation et demande aide
+  steps:
+  - intent: salutation
+  - action: utter_salutation
+  - intent: demande_aide
+  - action: utter_demande_aide
+
+- story: demande sur sécurité informatique
+  steps:
+  - intent: securite_informatique
+  - action: utter_securite_informatique
+
+- story: demande sur cloud computing
+  steps:
+  - intent: cloud_computing
+  - action: utter_cloud_computing
+
+- story: demande sur gestion des fichiers
+  steps:
+  - intent: gestion_fichiers
+  - action: utter_gestion_fichiers
+
+- story: demande sur Word
+  steps:
+  - intent: microsoft_word
+  - action: utter_microsoft_word
+
+- story: demande sur Excel
+  steps:
+  - intent: microsoft_excel
+  - action: utter_microsoft_excel
+
+- story: demande sur PowerPoint
+  steps:
+  - intent: microsoft_powerpoint
+  - action: utter_microsoft_powerpoint
+
+- story: demande sur ressources PDF
+  steps:
+  - intent: ressources_pdf
+  - action: utter_ressources_pdf
+
+- story: demande sur tutoriels vidéo
+  steps:
+  - intent: tutoriels_video
+  - action: utter_tutoriels_video
+
+- story: demande sur exercices pratiques
+  steps:
+  - intent: exercices_pratiques
+  - action: utter_exercices_pratiques
+
+- story: remerciement
+  steps:
+  - intent: merci
+  - action: utter_merci
+
+- story: salutation puis au revoir
+  steps:
+  - intent: salutation
+  - action: utter_salutation
+  - intent: au_revoir
+  - action: utter_au_revoir
+
+- story: recherche cours
+  steps:
+  - intent: recherche_cours
+  - action: action_search_course
+
+- story: question sur la culture digitale
+  steps:
+  - intent: ask_culture_digitale
+  - action: utter_ask_culture_digitale
+
+- story: recommandation cours
+  steps:
+  - intent: recommandation_cours
+  - action: action_recommend_course
+
+- story: demande quiz
+  steps:
+  - intent: demander_quiz
+  - action: utter_demander_quiz
+
+- story: demande vidéos
+  steps:
+  - intent: demander_videos
+  - action: utter_demander_videos
+
+- story: demande ebooks
+  steps:
+  - intent: demander_ebooks
+  - action: utter_demander_ebooks
+
+- story: demande TDs
+  steps:
+  - intent: demander_tds
+  - action: utter_demander_tds
+
+- story: demande aide navigation
+  steps:
+  - intent: demander_aide_navigation
+  - action: utter_demander_aide_navigation
+
+- story: assistance technique
+  steps:
+  - intent: demande_assistance_technique
+  - action: utter_demande_assistance_technique
+
+- story: demande inscription
+  steps:
+  - intent: demander_inscription
+  - action: utter_demander_inscription
+
+- story: demande connexion
+  steps:
+  - intent: demander_connexion
+  - action: utter_demander_connexion
+
+- story: demande thématiques
+  steps:
+  - intent: demander_thematiques
+  - action: utter_demander_thematiques
+
+- story: question quiz spécifique
+  steps:
+  - intent: ask_quiz
+  - action: utter_ask_quiz
+
+- story: question vidéos spécifique
+  steps:
+  - intent: ask_videos
+  - action: utter_ask_videos
+
+- story: question profil spécifique
+  steps:
+  - intent: ask_profile
+  - action: utter_ask_profile
+
+- story: demande soutien pédagogique
+  steps:
+  - intent: demande_soutien_pedagogique
+  - action: utter_demande_soutien_pedagogique
+
+- story: conversation complète aide
+  steps:
+  - intent: salutation
+  - action: utter_salutation
+  - intent: demande_aide
+  - action: utter_demande_aide
+  - intent: ask_culture_digitale
+  - action: utter_ask_culture_digitale
+  - intent: merci
+  - action: utter_merci
+
+- story: simple au revoir
+  steps:
+  - intent: au_revoir
+  - action: utter_au_revoir
+
+- story: simple merci
+  steps:
+  - intent: merci
+  - action: utter_merci
+
+- story: cours puis merci
+  steps:
+  - intent: question_cours
+  - action: utter_question_cours
+  - intent: merci
+  - action: utter_merci

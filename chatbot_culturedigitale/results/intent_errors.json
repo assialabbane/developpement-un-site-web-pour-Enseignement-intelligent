@@ -1,0 +1,1514 @@
+[
+  {
+    "text": "hello",
+    "intent": "salutation",
+    "intent_prediction": {
+      "name": "au_revoir",
+      "confidence": 0.3661056458950043
+    }
+  },
+  {
+    "text": "bonsoir",
+    "intent": "salutation",
+    "intent_prediction": {
+      "name": "au_revoir",
+      "confidence": 0.7427487969398499
+    }
+  },
+  {
+    "text": "hey",
+    "intent": "salutation",
+    "intent_prediction": {
+      "name": "au_revoir",
+      "confidence": 0.7361757755279541
+    }
+  },
+  {
+    "text": "salutations",
+    "intent": "salutation",
+    "intent_prediction": {
+      "name": "au_revoir",
+      "confidence": 0.32622626423835754
+    }
+  },
+  {
+    "text": "merci au revoir",
+    "intent": "au_revoir",
+    "intent_prediction": {
+      "name": "merci",
+      "confidence": 0.8981887698173523
+    }
+  },
+  {
+    "text": "Quels cours me recommandes-tu ?",
+    "intent": "recommandation_cours",
+    "intent_prediction": {
+      "name": "demande_aide",
+      "confidence": 0.9093223810195923
+    }
+  },
+  {
+    "text": "Peux-tu me conseiller un cours ?",
+    "intent": "recommandation_cours",
+    "intent_prediction": {
+      "name": "demande_aide",
+      "confidence": 0.7867010235786438
+    }
+  },
+  {
+    "text": "As-tu une recommandation de cours ?",
+    "intent": "recommandation_cours",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.8016605973243713
+    }
+  },
+  {
+    "text": "Quel cours est utile pour débuter ?",
+    "intent": "recommandation_cours",
+    "intent_prediction": {
+      "name": "merci",
+      "confidence": 0.25871217250823975
+    }
+  },
+  {
+    "text": "Je cherche un cours intéressant, des idées ?",
+    "intent": "recommandation_cours",
+    "intent_prediction": {
+      "name": "recherche_cours",
+      "confidence": 0.30838140845298767
+    }
+  },
+  {
+    "text": "avez-vous un cours sur Word ?",
+    "intent": "recherche_cours",
+    "intent_prediction": {
+      "name": "microsoft_word",
+      "confidence": 0.9845514893531799
+    }
+  },
+  {
+    "text": "montre-moi un cours sur PowerPoint",
+    "intent": "recherche_cours",
+    "intent_prediction": {
+      "name": "microsoft_powerpoint",
+      "confidence": 0.7927813529968262
+    }
+  },
+  {
+    "text": "je veux apprendre la cybersécurité",
+    "intent": "recherche_cours",
+    "intent_prediction": {
+      "name": "securite_informatique",
+      "confidence": 0.9945613741874695
+    }
+  },
+  {
+    "text": "propose-moi un cours sur le cloud",
+    "intent": "recherche_cours",
+    "intent_prediction": {
+      "name": "cloud_computing",
+      "confidence": 0.8949118852615356
+    }
+  },
+  {
+    "text": "Je veux trouver un cours sur les fichiers",
+    "intent": "recherche_cours",
+    "intent_prediction": {
+      "name": "gestion_fichiers",
+      "confidence": 0.4925629496574402
+    }
+  },
+  {
+    "text": "Cherche-moi un cours sur les dossiers",
+    "intent": "recherche_cours",
+    "intent_prediction": {
+      "name": "gestion_fichiers",
+      "confidence": 0.587429404258728
+    }
+  },
+  {
+    "text": "Je veux un cours sur les fichiers",
+    "intent": "recherche_cours",
+    "intent_prediction": {
+      "name": "gestion_fichiers",
+      "confidence": 0.4830794036388397
+    }
+  },
+  {
+    "text": "Trouve-moi un cours sur la cybersécurité",
+    "intent": "recherche_cours",
+    "intent_prediction": {
+      "name": "securite_informatique",
+      "confidence": 0.9829350113868713
+    }
+  },
+  {
+    "text": "J'aimerais apprendre le codage web",
+    "intent": "recherche_cours",
+    "intent_prediction": {
+      "name": "cloud_computing",
+      "confidence": 0.36535945534706116
+    }
+  },
+  {
+    "text": "je veux faire un quiz",
+    "intent": "demander_quiz",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.820770263671875
+    }
+  },
+  {
+    "text": "où sont les quiz ?",
+    "intent": "demander_quiz",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.9820671081542969
+    }
+  },
+  {
+    "text": "tester mes connaissances",
+    "intent": "demander_quiz",
+    "intent_prediction": {
+      "name": "merci",
+      "confidence": 0.2649214565753937
+    }
+  },
+  {
+    "text": "faire une évaluation",
+    "intent": "demander_quiz",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.49823349714279175
+    }
+  },
+  {
+    "text": "quiz disponibles",
+    "intent": "demander_quiz",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.9977949857711792
+    }
+  },
+  {
+    "text": "commencer un test",
+    "intent": "demander_quiz",
+    "intent_prediction": {
+      "name": "merci",
+      "confidence": 0.29853761196136475
+    }
+  },
+  {
+    "text": "accéder aux quiz",
+    "intent": "demander_quiz",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.9960671067237854
+    }
+  },
+  {
+    "text": "évaluer mon niveau",
+    "intent": "demander_quiz",
+    "intent_prediction": {
+      "name": "salutation",
+      "confidence": 0.30047789216041565
+    }
+  },
+  {
+    "text": "quiz culture digitale",
+    "intent": "demander_quiz",
+    "intent_prediction": {
+      "name": "cloud_computing",
+      "confidence": 0.15145817399024963
+    }
+  },
+  {
+    "text": "tests disponibles",
+    "intent": "demander_quiz",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.991384744644165
+    }
+  },
+  {
+    "text": "avez-vous des ebooks ?",
+    "intent": "demander_ebooks",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.7487146854400635
+    }
+  },
+  {
+    "text": "où trouver les ebooks ?",
+    "intent": "demander_ebooks",
+    "intent_prediction": {
+      "name": "ressources_pdf",
+      "confidence": 0.9532299041748047
+    }
+  },
+  {
+    "text": "je cherche des livres numériques",
+    "intent": "demander_ebooks",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.4576568901538849
+    }
+  },
+  {
+    "text": "documentation disponible",
+    "intent": "demander_ebooks",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.9098153114318848
+    }
+  },
+  {
+    "text": "télécharger des ebooks",
+    "intent": "demander_ebooks",
+    "intent_prediction": {
+      "name": "ressources_pdf",
+      "confidence": 0.9955240488052368
+    }
+  },
+  {
+    "text": "accès aux ebooks",
+    "intent": "demander_ebooks",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.9093744158744812
+    }
+  },
+  {
+    "text": "livres électroniques",
+    "intent": "demander_ebooks",
+    "intent_prediction": {
+      "name": "microsoft_excel",
+      "confidence": 0.4568309187889099
+    }
+  },
+  {
+    "text": "ressources à télécharger",
+    "intent": "demander_ebooks",
+    "intent_prediction": {
+      "name": "ressources_pdf",
+      "confidence": 0.9983069896697998
+    }
+  },
+  {
+    "text": "documents pdf",
+    "intent": "demander_ebooks",
+    "intent_prediction": {
+      "name": "ressources_pdf",
+      "confidence": 0.998490571975708
+    }
+  },
+  {
+    "text": "bibliothèque numérique",
+    "intent": "demander_ebooks",
+    "intent_prediction": {
+      "name": "cloud_computing",
+      "confidence": 0.4072790741920471
+    }
+  },
+  {
+    "text": "où sont les vidéos ?",
+    "intent": "demander_videos",
+    "intent_prediction": {
+      "name": "tutoriels_video",
+      "confidence": 0.9926888346672058
+    }
+  },
+  {
+    "text": "je veux regarder des vidéos",
+    "intent": "demander_videos",
+    "intent_prediction": {
+      "name": "tutoriels_video",
+      "confidence": 0.9957149624824524
+    }
+  },
+  {
+    "text": "contenu vidéo disponible",
+    "intent": "demander_videos",
+    "intent_prediction": {
+      "name": "tutoriels_video",
+      "confidence": 0.984122633934021
+    }
+  },
+  {
+    "text": "tutoriels vidéo",
+    "intent": "demander_videos",
+    "intent_prediction": {
+      "name": "tutoriels_video",
+      "confidence": 0.9984411597251892
+    }
+  },
+  {
+    "text": "accéder aux vidéos",
+    "intent": "demander_videos",
+    "intent_prediction": {
+      "name": "tutoriels_video",
+      "confidence": 0.9696654677391052
+    }
+  },
+  {
+    "text": "voir les vidéos de formation",
+    "intent": "demander_videos",
+    "intent_prediction": {
+      "name": "tutoriels_video",
+      "confidence": 0.9956657290458679
+    }
+  },
+  {
+    "text": "ressources vidéo",
+    "intent": "demander_videos",
+    "intent_prediction": {
+      "name": "tutoriels_video",
+      "confidence": 0.9919291734695435
+    }
+  },
+  {
+    "text": "cours en vidéo",
+    "intent": "demander_videos",
+    "intent_prediction": {
+      "name": "tutoriels_video",
+      "confidence": 0.9981295466423035
+    }
+  },
+  {
+    "text": "vidéos pédagogiques",
+    "intent": "demander_videos",
+    "intent_prediction": {
+      "name": "tutoriels_video",
+      "confidence": 0.9949443936347961
+    }
+  },
+  {
+    "text": "où sont les TD ?",
+    "intent": "demander_tds",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.9681374430656433
+    }
+  },
+  {
+    "text": "accéder aux travaux dirigés",
+    "intent": "demander_tds",
+    "intent_prediction": {
+      "name": "exercices_pratiques",
+      "confidence": 0.8310458660125732
+    }
+  },
+  {
+    "text": "exercices pratiques",
+    "intent": "demander_tds",
+    "intent_prediction": {
+      "name": "exercices_pratiques",
+      "confidence": 0.9991675615310669
+    }
+  },
+  {
+    "text": "je veux faire des exercices",
+    "intent": "demander_tds",
+    "intent_prediction": {
+      "name": "exercices_pratiques",
+      "confidence": 0.9962754249572754
+    }
+  },
+  {
+    "text": "TD disponibles",
+    "intent": "demander_tds",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.9953100085258484
+    }
+  },
+  {
+    "text": "travaux pratiques",
+    "intent": "demander_tds",
+    "intent_prediction": {
+      "name": "exercices_pratiques",
+      "confidence": 0.9987738728523254
+    }
+  },
+  {
+    "text": "pratiquer les concepts",
+    "intent": "demander_tds",
+    "intent_prediction": {
+      "name": "exercices_pratiques",
+      "confidence": 0.9681333303451538
+    }
+  },
+  {
+    "text": "exercices à faire",
+    "intent": "demander_tds",
+    "intent_prediction": {
+      "name": "exercices_pratiques",
+      "confidence": 0.9981240630149841
+    }
+  },
+  {
+    "text": "TD culture digitale",
+    "intent": "demander_tds",
+    "intent_prediction": {
+      "name": "cloud_computing",
+      "confidence": 0.16940610110759735
+    }
+  },
+  {
+    "text": "comment naviguer sur le site ?",
+    "intent": "demander_aide_navigation",
+    "intent_prediction": {
+      "name": "securite_informatique",
+      "confidence": 0.37400388717651367
+    }
+  },
+  {
+    "text": "je suis perdu",
+    "intent": "demander_aide_navigation",
+    "intent_prediction": {
+      "name": "merci",
+      "confidence": 0.9131127595901489
+    }
+  },
+  {
+    "text": "aide à la navigation",
+    "intent": "demander_aide_navigation",
+    "intent_prediction": {
+      "name": "demande_aide",
+      "confidence": 0.398458868265152
+    }
+  },
+  {
+    "text": "guide du site",
+    "intent": "demander_aide_navigation",
+    "intent_prediction": {
+      "name": "ressources_pdf",
+      "confidence": 0.7668275237083435
+    }
+  },
+  {
+    "text": "comment ça marche ?",
+    "intent": "demander_aide_navigation",
+    "intent_prediction": {
+      "name": "gestion_fichiers",
+      "confidence": 0.25187772512435913
+    }
+  },
+  {
+    "text": "où trouver les ressources ?",
+    "intent": "demander_aide_navigation",
+    "intent_prediction": {
+      "name": "ressources_pdf",
+      "confidence": 0.9918334484100342
+    }
+  },
+  {
+    "text": "comment utiliser le site ?",
+    "intent": "demander_aide_navigation",
+    "intent_prediction": {
+      "name": "cloud_computing",
+      "confidence": 0.7511968016624451
+    }
+  },
+  {
+    "text": "besoin d'aide pour naviguer",
+    "intent": "demander_aide_navigation",
+    "intent_prediction": {
+      "name": "demande_aide",
+      "confidence": 0.983053982257843
+    }
+  },
+  {
+    "text": "plan du site",
+    "intent": "demander_aide_navigation",
+    "intent_prediction": {
+      "name": "au_revoir",
+      "confidence": 0.33950620889663696
+    }
+  },
+  {
+    "text": "guide d'utilisation",
+    "intent": "demander_aide_navigation",
+    "intent_prediction": {
+      "name": "ressources_pdf",
+      "confidence": 0.6831452250480652
+    }
+  },
+  {
+    "text": "quels sujets sont traités ?",
+    "intent": "demander_thematiques",
+    "intent_prediction": {
+      "name": "demande_aide",
+      "confidence": 0.992253839969635
+    }
+  },
+  {
+    "text": "thèmes abordés",
+    "intent": "demander_thematiques",
+    "intent_prediction": {
+      "name": "exercices_pratiques",
+      "confidence": 0.1777818202972412
+    }
+  },
+  {
+    "text": "contenu des cours",
+    "intent": "demander_thematiques",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.6739336848258972
+    }
+  },
+  {
+    "text": "programme de formation",
+    "intent": "demander_thematiques",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.3738243579864502
+    }
+  },
+  {
+    "text": "sujets disponibles",
+    "intent": "demander_thematiques",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.9928268790245056
+    }
+  },
+  {
+    "text": "thématiques culture digitale",
+    "intent": "demander_thematiques",
+    "intent_prediction": {
+      "name": "microsoft_excel",
+      "confidence": 0.4416704475879669
+    }
+  },
+  {
+    "text": "que peut-on apprendre ?",
+    "intent": "demander_thematiques",
+    "intent_prediction": {
+      "name": "demande_aide",
+      "confidence": 0.843714714050293
+    }
+  },
+  {
+    "text": "domaines couverts",
+    "intent": "demander_thematiques",
+    "intent_prediction": {
+      "name": "ressources_pdf",
+      "confidence": 0.5983309149742126
+    }
+  },
+  {
+    "text": "programme pédagogique",
+    "intent": "demander_thematiques",
+    "intent_prediction": {
+      "name": "au_revoir",
+      "confidence": 0.3196863532066345
+    }
+  },
+  {
+    "text": "recherche par thème",
+    "intent": "recherche_avancee",
+    "intent_prediction": {
+      "name": "merci",
+      "confidence": 0.7478631734848022
+    }
+  },
+  {
+    "text": "filtrer les cours",
+    "intent": "recherche_avancee",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.8503457307815552
+    }
+  },
+  {
+    "text": "recherche par niveau",
+    "intent": "recherche_avancee",
+    "intent_prediction": {
+      "name": "merci",
+      "confidence": 0.6844694018363953
+    }
+  },
+  {
+    "text": "trouver des ressources spécifiques",
+    "intent": "recherche_avancee",
+    "intent_prediction": {
+      "name": "ressources_pdf",
+      "confidence": 0.9671383500099182
+    }
+  },
+  {
+    "text": "recherche personnalisée",
+    "intent": "recherche_avancee",
+    "intent_prediction": {
+      "name": "recherche_cours",
+      "confidence": 0.38214245438575745
+    }
+  },
+  {
+    "text": "options de recherche",
+    "intent": "recherche_avancee",
+    "intent_prediction": {
+      "name": "microsoft_powerpoint",
+      "confidence": 0.26418134570121765
+    }
+  },
+  {
+    "text": "filtres avancés",
+    "intent": "recherche_avancee",
+    "intent_prediction": {
+      "name": "exercices_pratiques",
+      "confidence": 0.5354913473129272
+    }
+  },
+  {
+    "text": "recherche détaillée",
+    "intent": "recherche_avancee",
+    "intent_prediction": {
+      "name": "ressources_pdf",
+      "confidence": 0.8581803441047668
+    }
+  },
+  {
+    "text": "nouveaux cours disponibles",
+    "intent": "demander_nouveautes",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.9942779541015625
+    }
+  },
+  {
+    "text": "dernières mises à jour",
+    "intent": "demander_nouveautes",
+    "intent_prediction": {
+      "name": "microsoft_word",
+      "confidence": 0.18919406831264496
+    }
+  },
+  {
+    "text": "récentes formations",
+    "intent": "demander_nouveautes",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.43092286586761475
+    }
+  },
+  {
+    "text": "nouveautés du site",
+    "intent": "demander_nouveautes",
+    "intent_prediction": {
+      "name": "ressources_pdf",
+      "confidence": 0.21887905895709991
+    }
+  },
+  {
+    "text": "nouvelles ressources",
+    "intent": "demander_nouveautes",
+    "intent_prediction": {
+      "name": "ressources_pdf",
+      "confidence": 0.9233586192131042
+    }
+  },
+  {
+    "text": "actualités formation",
+    "intent": "demander_nouveautes",
+    "intent_prediction": {
+      "name": "demande_aide",
+      "confidence": 0.7873640656471252
+    }
+  },
+  {
+    "text": "derniers contenus",
+    "intent": "demander_nouveautes",
+    "intent_prediction": {
+      "name": "gestion_fichiers",
+      "confidence": 0.659726083278656
+    }
+  },
+  {
+    "text": "mises à jour récentes",
+    "intent": "demander_nouveautes",
+    "intent_prediction": {
+      "name": "exercices_pratiques",
+      "confidence": 0.16395440697669983
+    }
+  },
+  {
+    "text": "comment se connecter ?",
+    "intent": "demander_connexion",
+    "intent_prediction": {
+      "name": "securite_informatique",
+      "confidence": 0.5888167023658752
+    }
+  },
+  {
+    "text": "problème de connexion",
+    "intent": "demander_connexion",
+    "intent_prediction": {
+      "name": "au_revoir",
+      "confidence": 0.49754709005355835
+    }
+  },
+  {
+    "text": "connexion au compte",
+    "intent": "demander_connexion",
+    "intent_prediction": {
+      "name": "au_revoir",
+      "confidence": 0.41678911447525024
+    }
+  },
+  {
+    "text": "se logger",
+    "intent": "demander_connexion",
+    "intent_prediction": {
+      "name": "au_revoir",
+      "confidence": 0.38662418723106384
+    }
+  },
+  {
+    "text": "accéder à mon compte",
+    "intent": "demander_connexion",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.9907400608062744
+    }
+  },
+  {
+    "text": "identifiants perdus",
+    "intent": "demander_connexion",
+    "intent_prediction": {
+      "name": "gestion_fichiers",
+      "confidence": 0.2652348577976227
+    }
+  },
+  {
+    "text": "mot de passe oublié",
+    "intent": "demander_connexion",
+    "intent_prediction": {
+      "name": "merci",
+      "confidence": 0.2924879193305969
+    }
+  },
+  {
+    "text": "problème d'authentification",
+    "intent": "demander_connexion",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.27577441930770874
+    }
+  },
+  {
+    "text": "login",
+    "intent": "demander_connexion",
+    "intent_prediction": {
+      "name": "cloud_computing",
+      "confidence": 0.5431203842163086
+    }
+  },
+  {
+    "text": "je ne peux pas me connecter",
+    "intent": "demander_connexion",
+    "intent_prediction": {
+      "name": "au_revoir",
+      "confidence": 0.30637550354003906
+    }
+  },
+  {
+    "text": "problème d'accès",
+    "intent": "demander_connexion",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.7330441474914551
+    }
+  },
+  {
+    "text": "impossible de se connecter",
+    "intent": "demander_connexion",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.19505061209201813
+    }
+  },
+  {
+    "text": "erreur de connexion",
+    "intent": "demander_connexion",
+    "intent_prediction": {
+      "name": "microsoft_excel",
+      "confidence": 0.21483290195465088
+    }
+  },
+  {
+    "text": "problème d'identification",
+    "intent": "demander_connexion",
+    "intent_prediction": {
+      "name": "microsoft_powerpoint",
+      "confidence": 0.15208987891674042
+    }
+  },
+  {
+    "text": "je ne comprends pas",
+    "intent": "demande_aide",
+    "intent_prediction": {
+      "name": "au_revoir",
+      "confidence": 0.40339112281799316
+    }
+  },
+  {
+    "text": "je suis bloqué",
+    "intent": "demande_aide",
+    "intent_prediction": {
+      "name": "merci",
+      "confidence": 0.7813040018081665
+    }
+  },
+  {
+    "text": "je ne trouve pas",
+    "intent": "demande_aide",
+    "intent_prediction": {
+      "name": "au_revoir",
+      "confidence": 0.619874119758606
+    }
+  },
+  {
+    "text": "je ne comprends pas comment ça marche",
+    "intent": "demande_aide",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.705987811088562
+    }
+  },
+  {
+    "text": "comment s'inscrire ?",
+    "intent": "demander_inscription",
+    "intent_prediction": {
+      "name": "securite_informatique",
+      "confidence": 0.31500932574272156
+    }
+  },
+  {
+    "text": "créer un compte",
+    "intent": "demander_inscription",
+    "intent_prediction": {
+      "name": "microsoft_powerpoint",
+      "confidence": 0.3930659592151642
+    }
+  },
+  {
+    "text": "procédure d'inscription",
+    "intent": "demander_inscription",
+    "intent_prediction": {
+      "name": "microsoft_powerpoint",
+      "confidence": 0.24350254237651825
+    }
+  },
+  {
+    "text": "je veux m'inscrire",
+    "intent": "demander_inscription",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.8673871755599976
+    }
+  },
+  {
+    "text": "devenir membre",
+    "intent": "demander_inscription",
+    "intent_prediction": {
+      "name": "merci",
+      "confidence": 0.34846076369285583
+    }
+  },
+  {
+    "text": "création de compte",
+    "intent": "demander_inscription",
+    "intent_prediction": {
+      "name": "microsoft_powerpoint",
+      "confidence": 0.49857062101364136
+    }
+  },
+  {
+    "text": "s'enregistrer",
+    "intent": "demander_inscription",
+    "intent_prediction": {
+      "name": "exercices_pratiques",
+      "confidence": 0.3994840085506439
+    }
+  },
+  {
+    "text": "formulaire d'inscription",
+    "intent": "demander_inscription",
+    "intent_prediction": {
+      "name": "microsoft_excel",
+      "confidence": 0.5392307639122009
+    }
+  },
+  {
+    "text": "rejoindre la plateforme",
+    "intent": "demander_inscription",
+    "intent_prediction": {
+      "name": "securite_informatique",
+      "confidence": 0.33092790842056274
+    }
+  },
+  {
+    "text": "je veux créer un compte",
+    "intent": "demander_inscription",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.7170961499214172
+    }
+  },
+  {
+    "text": "comment créer un compte ?",
+    "intent": "demander_inscription",
+    "intent_prediction": {
+      "name": "microsoft_excel",
+      "confidence": 0.2436789572238922
+    }
+  },
+  {
+    "text": "je veux m'inscrire sur le site",
+    "intent": "demander_inscription",
+    "intent_prediction": {
+      "name": "securite_informatique",
+      "confidence": 0.4341891407966614
+    }
+  },
+  {
+    "text": "je veux créer un profil",
+    "intent": "demander_inscription",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.5240927934646606
+    }
+  },
+  {
+    "text": "je veux m'inscrire pour les cours",
+    "intent": "demander_inscription",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.936785101890564
+    }
+  },
+  {
+    "text": "j'ai un problème technique",
+    "intent": "demande_assistance_technique",
+    "intent_prediction": {
+      "name": "demande_aide",
+      "confidence": 0.8573816418647766
+    }
+  },
+  {
+    "text": "le site ne fonctionne pas",
+    "intent": "demande_assistance_technique",
+    "intent_prediction": {
+      "name": "au_revoir",
+      "confidence": 0.8549601435661316
+    }
+  },
+  {
+    "text": "je rencontre un bug",
+    "intent": "demande_assistance_technique",
+    "intent_prediction": {
+      "name": "merci",
+      "confidence": 0.3368763327598572
+    }
+  },
+  {
+    "text": "erreur technique",
+    "intent": "demande_assistance_technique",
+    "intent_prediction": {
+      "name": "demande_aide",
+      "confidence": 0.17667445540428162
+    }
+  },
+  {
+    "text": "problème d'affichage",
+    "intent": "demande_assistance_technique",
+    "intent_prediction": {
+      "name": "cloud_computing",
+      "confidence": 0.44635406136512756
+    }
+  },
+  {
+    "text": "le site est lent",
+    "intent": "demande_assistance_technique",
+    "intent_prediction": {
+      "name": "cloud_computing",
+      "confidence": 0.6368656754493713
+    }
+  },
+  {
+    "text": "je ne peux pas accéder",
+    "intent": "demande_assistance_technique",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.99308842420578
+    }
+  },
+  {
+    "text": "problème de chargement",
+    "intent": "demande_assistance_technique",
+    "intent_prediction": {
+      "name": "ressources_pdf",
+      "confidence": 0.5826695561408997
+    }
+  },
+  {
+    "text": "le site est en panne",
+    "intent": "demande_assistance_technique",
+    "intent_prediction": {
+      "name": "cloud_computing",
+      "confidence": 0.7724713683128357
+    }
+  },
+  {
+    "text": "je ne peux pas utiliser le site",
+    "intent": "demande_assistance_technique",
+    "intent_prediction": {
+      "name": "cloud_computing",
+      "confidence": 0.5944952964782715
+    }
+  },
+  {
+    "text": "problème de performance",
+    "intent": "demande_assistance_technique",
+    "intent_prediction": {
+      "name": "microsoft_word",
+      "confidence": 0.5554851293563843
+    }
+  },
+  {
+    "text": "le site plante",
+    "intent": "demande_assistance_technique",
+    "intent_prediction": {
+      "name": "microsoft_word",
+      "confidence": 0.3172661364078522
+    }
+  },
+  {
+    "text": "erreur 404",
+    "intent": "demande_assistance_technique",
+    "intent_prediction": {
+      "name": "au_revoir",
+      "confidence": 0.1977769285440445
+    }
+  },
+  {
+    "text": "erreur serveur",
+    "intent": "demande_assistance_technique",
+    "intent_prediction": {
+      "name": "microsoft_excel",
+      "confidence": 0.17378436028957367
+    }
+  },
+  {
+    "text": "problème de connexion internet",
+    "intent": "demande_assistance_technique",
+    "intent_prediction": {
+      "name": "au_revoir",
+      "confidence": 0.42333436012268066
+    }
+  },
+  {
+    "text": "j'ai besoin d'aide pour comprendre",
+    "intent": "demande_soutien_pedagogique",
+    "intent_prediction": {
+      "name": "demande_aide",
+      "confidence": 0.9952178001403809
+    }
+  },
+  {
+    "text": "je ne comprends pas le cours",
+    "intent": "demande_soutien_pedagogique",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.7797123789787292
+    }
+  },
+  {
+    "text": "j'ai des difficultés",
+    "intent": "demande_soutien_pedagogique",
+    "intent_prediction": {
+      "name": "demande_aide",
+      "confidence": 0.7692482471466064
+    }
+  },
+  {
+    "text": "je ne vois pas comment faire",
+    "intent": "demande_soutien_pedagogique",
+    "intent_prediction": {
+      "name": "au_revoir",
+      "confidence": 0.5300050377845764
+    }
+  },
+  {
+    "text": "j'ai besoin d'explications",
+    "intent": "demande_soutien_pedagogique",
+    "intent_prediction": {
+      "name": "demande_aide",
+      "confidence": 0.9834542274475098
+    }
+  },
+  {
+    "text": "je ne comprends pas le concept",
+    "intent": "demande_soutien_pedagogique",
+    "intent_prediction": {
+      "name": "cloud_computing",
+      "confidence": 0.7012608051300049
+    }
+  },
+  {
+    "text": "j'ai besoin d'un exemple",
+    "intent": "demande_soutien_pedagogique",
+    "intent_prediction": {
+      "name": "demande_aide",
+      "confidence": 0.9806117415428162
+    }
+  },
+  {
+    "text": "je ne vois pas le lien",
+    "intent": "demande_soutien_pedagogique",
+    "intent_prediction": {
+      "name": "au_revoir",
+      "confidence": 0.46957626938819885
+    }
+  },
+  {
+    "text": "j'ai besoin d'être guidé",
+    "intent": "demande_soutien_pedagogique",
+    "intent_prediction": {
+      "name": "demande_aide",
+      "confidence": 0.9933716058731079
+    }
+  },
+  {
+    "text": "je ne vois pas la solution",
+    "intent": "demande_soutien_pedagogique",
+    "intent_prediction": {
+      "name": "au_revoir",
+      "confidence": 0.907842755317688
+    }
+  },
+  {
+    "text": "j'ai besoin d'un tutoriel",
+    "intent": "demande_soutien_pedagogique",
+    "intent_prediction": {
+      "name": "demande_aide",
+      "confidence": 0.9735548496246338
+    }
+  },
+  {
+    "text": "je ne sais pas par où commencer",
+    "intent": "demande_soutien_pedagogique",
+    "intent_prediction": {
+      "name": "au_revoir",
+      "confidence": 0.3689430058002472
+    }
+  },
+  {
+    "text": "j'ai besoin d'un conseil",
+    "intent": "demande_soutien_pedagogique",
+    "intent_prediction": {
+      "name": "demande_aide",
+      "confidence": 0.9817549586296082
+    }
+  },
+  {
+    "text": "j'ai besoin d'aide pour progresser",
+    "intent": "demande_soutien_pedagogique",
+    "intent_prediction": {
+      "name": "demande_aide",
+      "confidence": 0.9920422434806824
+    }
+  },
+  {
+    "text": "quel cours me conviendrait ?",
+    "intent": "demande_recommandation_personnalisee",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.7528883218765259
+    }
+  },
+  {
+    "text": "quelles ressources me sont utiles ?",
+    "intent": "demande_recommandation_personnalisee",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.6784088611602783
+    }
+  },
+  {
+    "text": "quelles formations m'intéressent ?",
+    "intent": "demande_recommandation_personnalisee",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.7239788174629211
+    }
+  },
+  {
+    "text": "quelles compétences devrais-je développer ?",
+    "intent": "demande_recommandation_personnalisee",
+    "intent_prediction": {
+      "name": "exercices_pratiques",
+      "confidence": 0.4775928556919098
+    }
+  },
+  {
+    "text": "quelles ressources me seront utiles ?",
+    "intent": "demande_recommandation_personnalisee",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.3620748519897461
+    }
+  },
+  {
+    "text": "quelles formations me sont recommandées ?",
+    "intent": "demande_recommandation_personnalisee",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.9689810872077942
+    }
+  },
+  {
+    "text": "quelles compétences me manquent ?",
+    "intent": "demande_recommandation_personnalisee",
+    "intent_prediction": {
+      "name": "exercices_pratiques",
+      "confidence": 0.8305535316467285
+    }
+  },
+  {
+    "text": "quelles ressources m'aideront ?",
+    "intent": "demande_recommandation_personnalisee",
+    "intent_prediction": {
+      "name": "demande_aide",
+      "confidence": 0.8930952548980713
+    }
+  },
+  {
+    "text": "quelles formations me seront utiles ?",
+    "intent": "demande_recommandation_personnalisee",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.9698801636695862
+    }
+  },
+  {
+    "text": "quelles compétences devrais-je acquérir ?",
+    "intent": "demande_recommandation_personnalisee",
+    "intent_prediction": {
+      "name": "exercices_pratiques",
+      "confidence": 0.5487220883369446
+    }
+  },
+  {
+    "text": "quelles ressources me seront bénéfiques ?",
+    "intent": "demande_recommandation_personnalisee",
+    "intent_prediction": {
+      "name": "demande_aide",
+      "confidence": 0.35247188806533813
+    }
+  },
+  {
+    "text": "quelles formations me seront bénéfiques ?",
+    "intent": "demande_recommandation_personnalisee",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.9271928071975708
+    }
+  },
+  {
+    "text": "quelles compétences me manquent pour progresser ?",
+    "intent": "demande_recommandation_personnalisee",
+    "intent_prediction": {
+      "name": "exercices_pratiques",
+      "confidence": 0.696625292301178
+    }
+  },
+  {
+    "text": "quelles ressources me seront utiles pour apprendre ?",
+    "intent": "demande_recommandation_personnalisee",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.4213051199913025
+    }
+  },
+  {
+    "text": "quelles formations me seront utiles pour progresser ?",
+    "intent": "demande_recommandation_personnalisee",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.8633909225463867
+    }
+  },
+  {
+    "text": "Comment passer un quiz ?",
+    "intent": "ask_quiz",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.2009342908859253
+    }
+  },
+  {
+    "text": "Où puis-je trouver les quiz ?",
+    "intent": "ask_quiz",
+    "intent_prediction": {
+      "name": "ressources_pdf",
+      "confidence": 0.9529429078102112
+    }
+  },
+  {
+    "text": "Je veux faire un quiz",
+    "intent": "ask_quiz",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.8102800846099854
+    }
+  },
+  {
+    "text": "Où est la section quiz ?",
+    "intent": "ask_quiz",
+    "intent_prediction": {
+      "name": "merci",
+      "confidence": 0.3621785342693329
+    }
+  },
+  {
+    "text": "Où sont les vidéos ?",
+    "intent": "ask_videos",
+    "intent_prediction": {
+      "name": "tutoriels_video",
+      "confidence": 0.9928781390190125
+    }
+  },
+  {
+    "text": "Je veux voir les vidéos",
+    "intent": "ask_videos",
+    "intent_prediction": {
+      "name": "tutoriels_video",
+      "confidence": 0.9907298684120178
+    }
+  },
+  {
+    "text": "Comment accéder aux vidéos ?",
+    "intent": "ask_videos",
+    "intent_prediction": {
+      "name": "tutoriels_video",
+      "confidence": 0.8373069167137146
+    }
+  },
+  {
+    "text": "Où puis-je regarder des vidéos ?",
+    "intent": "ask_videos",
+    "intent_prediction": {
+      "name": "tutoriels_video",
+      "confidence": 0.9974736571311951
+    }
+  },
+  {
+    "text": "Qu'est-ce que la culture digitale ?",
+    "intent": "ask_culture_digitale",
+    "intent_prediction": {
+      "name": "cloud_computing",
+      "confidence": 0.869675874710083
+    }
+  },
+  {
+    "text": "C'est quoi la culture digitale ?",
+    "intent": "ask_culture_digitale",
+    "intent_prediction": {
+      "name": "demande_aide",
+      "confidence": 0.26753854751586914
+    }
+  },
+  {
+    "text": "Peux-tu expliquer la culture digitale ?",
+    "intent": "ask_culture_digitale",
+    "intent_prediction": {
+      "name": "demande_aide",
+      "confidence": 0.9076730608940125
+    }
+  },
+  {
+    "text": "Que signifie culture digitale ?",
+    "intent": "ask_culture_digitale",
+    "intent_prediction": {
+      "name": "cloud_computing",
+      "confidence": 0.5300028920173645
+    }
+  },
+  {
+    "text": "Que veux dire culture digitale ?",
+    "intent": "ask_culture_digitale",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.666930615901947
+    }
+  },
+  {
+    "text": "Explique-moi la culture digitale",
+    "intent": "ask_culture_digitale",
+    "intent_prediction": {
+      "name": "demande_aide",
+      "confidence": 0.40455034375190735
+    }
+  },
+  {
+    "text": "Définition de la culture digitale",
+    "intent": "ask_culture_digitale",
+    "intent_prediction": {
+      "name": "securite_informatique",
+      "confidence": 0.5345687866210938
+    }
+  },
+  {
+    "text": "Qu'est-ce que le digital ?",
+    "intent": "ask_culture_digitale",
+    "intent_prediction": {
+      "name": "cloud_computing",
+      "confidence": 0.97847580909729
+    }
+  },
+  {
+    "text": "Peux-tu m'expliquer la culture numérique ?",
+    "intent": "ask_culture_digitale",
+    "intent_prediction": {
+      "name": "demande_aide",
+      "confidence": 0.9644023776054382
+    }
+  },
+  {
+    "text": "Où puis-je voir mes informations ?",
+    "intent": "ask_profile",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.49189454317092896
+    }
+  },
+  {
+    "text": "Comment modifier mon profil ?",
+    "intent": "ask_profile",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.5376054048538208
+    }
+  },
+  {
+    "text": "Je veux voir mon compte",
+    "intent": "ask_profile",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.9287904500961304
+    }
+  },
+  {
+    "text": "Où sont mes informations personnelles ?",
+    "intent": "ask_profile",
+    "intent_prediction": {
+      "name": "question_cours",
+      "confidence": 0.6178844571113586
+    }
+  }
+]

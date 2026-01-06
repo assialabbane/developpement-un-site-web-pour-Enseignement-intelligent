@@ -1,0 +1,86 @@
+[
+  {
+    "text": "avez-vous un cours sur Word ?",
+    "entities": [
+      {
+        "start": 23,
+        "end": 27,
+        "value": "Word",
+        "entity": "search_term"
+      }
+    ],
+    "predicted_entities": []
+  },
+  {
+    "text": "montre-moi un cours sur PowerPoint",
+    "entities": [
+      {
+        "start": 24,
+        "end": 34,
+        "value": "PowerPoint",
+        "entity": "search_term"
+      }
+    ],
+    "predicted_entities": []
+  },
+  {
+    "text": "je veux apprendre la cybersécurité",
+    "entities": [
+      {
+        "start": 18,
+        "end": 34,
+        "value": "la cybersécurité",
+        "entity": "search_term"
+      }
+    ],
+    "predicted_entities": []
+  },
+  {
+    "text": "propose-moi un cours sur le cloud",
+    "entities": [
+      {
+        "start": 25,
+        "end": 33,
+        "value": "le cloud",
+        "entity": "search_term"
+      }
+    ],
+    "predicted_entities": []
+  },
+  {
+    "text": "Je veux un cours sur les fichiers",
+    "entities": [
+      {
+        "start": 21,
+        "end": 33,
+        "value": "les fichiers",
+        "entity": "search_term"
+      }
+    ],
+    "predicted_entities": []
+  },
+  {
+    "text": "Trouve-moi un cours sur la cybersécurité",
+    "entities": [
+      {
+        "start": 24,
+        "end": 40,
+        "value": "la cybersécurité",
+        "entity": "search_term"
+      }
+    ],
+    "predicted_entities": []
+  },
+  {
+    "text": "J'aimerais apprendre le codage web",
+    "entities": [
+      {
+        "start": 21,
+        "end": 34,
+        "value": "le codage web",
+        "entity": "search_term"
+      }
+    ],
+    "predicted_entities": []
+  }
+]

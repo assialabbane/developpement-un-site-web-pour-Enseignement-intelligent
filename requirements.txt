@@ -1,0 +1,5 @@
+rasa==3.6.10
+rasa-sdk==3.6.2
+sqlalchemy<2.0
+rasa-sdk
+

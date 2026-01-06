@@ -1,0 +1,328 @@
+{
+  "microsoft_excel": {
+    "precision": 0.5714285714285714,
+    "recall": 1.0,
+    "f1-score": 0.7272727272727273,
+    "support": 8,
+    "confused_with": {}
+  },
+  "demander_tds": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 9,
+    "confused_with": {
+      "exercices_pratiques": 6,
+      "question_cours": 2,
+      "cloud_computing": 1
+    }
+  },
+  "recherche_avancee": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 8,
+    "confused_with": {
+      "merci": 2,
+      "ressources_pdf": 2,
+      "microsoft_powerpoint": 1
+    }
+  },
+  "demande_assistance_technique": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 15,
+    "confused_with": {
+      "cloud_computing": 4,
+      "au_revoir": 3,
+      "microsoft_word": 2
+    }
+  },
+  "gestion_fichiers": {
+    "precision": 0.5714285714285714,
+    "recall": 1.0,
+    "f1-score": 0.7272727272727273,
+    "support": 8,
+    "confused_with": {}
+  },
+  "demander_connexion": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 14,
+    "confused_with": {
+      "au_revoir": 4,
+      "question_cours": 4,
+      "microsoft_powerpoint": 1
+    }
+  },
+  "ask_culture_digitale": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 9,
+    "confused_with": {
+      "demande_aide": 4,
+      "cloud_computing": 3,
+      "question_cours": 1
+    }
+  },
+  "securite_informatique": {
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1-score": 0.6666666666666666,
+    "support": 8,
+    "confused_with": {}
+  },
+  "merci": {
+    "precision": 0.45454545454545453,
+    "recall": 1.0,
+    "f1-score": 0.625,
+    "support": 10,
+    "confused_with": {}
+  },
+  "microsoft_powerpoint": {
+    "precision": 0.5714285714285714,
+    "recall": 1.0,
+    "f1-score": 0.7272727272727273,
+    "support": 8,
+    "confused_with": {}
+  },
+  "demander_quiz": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 10,
+    "confused_with": {
+      "question_cours": 6,
+      "merci": 2,
+      "salutation": 1
+    }
+  },
+  "ask_videos": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 4,
+    "confused_with": {
+      "tutoriels_video": 4
+    }
+  },
+  "question_cours": {
+    "precision": 0.17857142857142858,
+    "recall": 1.0,
+    "f1-score": 0.30303030303030304,
+    "support": 10,
+    "confused_with": {}
+  },
+  "exercices_pratiques": {
+    "precision": 0.36363636363636365,
+    "recall": 1.0,
+    "f1-score": 0.5333333333333333,
+    "support": 8,
+    "confused_with": {}
+  },
+  "demande_aide": {
+    "precision": 0.34285714285714286,
+    "recall": 0.75,
+    "f1-score": 0.47058823529411753,
+    "support": 16,
+    "confused_with": {
+      "au_revoir": 2,
+      "question_cours": 1
+    }
+  },
+  "cloud_computing": {
+    "precision": 0.34782608695652173,
+    "recall": 1.0,
+    "f1-score": 0.5161290322580645,
+    "support": 8,
+    "confused_with": {}
+  },
+  "demander_nouveautes": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 8,
+    "confused_with": {
+      "ressources_pdf": 2,
+      "question_cours": 2,
+      "gestion_fichiers": 1
+    }
+  },
+  "demande_recommandation_personnalisee": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 15,
+    "confused_with": {
+      "question_cours": 9,
+      "exercices_pratiques": 4,
+      "demande_aide": 2
+    }
+  },
+  "recommandation_cours": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 5,
+    "confused_with": {
+      "demande_aide": 2,
+      "recherche_cours": 1,
+      "question_cours": 1
+    }
+  },
+  "ask_profile": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 4,
+    "confused_with": {
+      "question_cours": 4
+    }
+  },
+  "ressources_pdf": {
+    "precision": 0.36363636363636365,
+    "recall": 1.0,
+    "f1-score": 0.5333333333333333,
+    "support": 8,
+    "confused_with": {}
+  },
+  "microsoft_word": {
+    "precision": 0.6666666666666666,
+    "recall": 1.0,
+    "f1-score": 0.8,
+    "support": 8,
+    "confused_with": {}
+  },
+  "au_revoir": {
+    "precision": 0.24,
+    "recall": 0.8571428571428571,
+    "f1-score": 0.375,
+    "support": 7,
+    "confused_with": {
+      "merci": 1
+    }
+  },
+  "salutation": {
+    "precision": 0.8,
+    "recall": 0.5,
+    "f1-score": 0.6153846153846154,
+    "support": 8,
+    "confused_with": {
+      "au_revoir": 4
+    }
+  },
+  "tutoriels_video": {
+    "precision": 0.38095238095238093,
+    "recall": 1.0,
+    "f1-score": 0.5517241379310345,
+    "support": 8,
+    "confused_with": {}
+  },
+  "demander_ebooks": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 10,
+    "confused_with": {
+      "ressources_pdf": 4,
+      "question_cours": 4,
+      "cloud_computing": 1
+    }
+  },
+  "demander_aide_navigation": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 10,
+    "confused_with": {
+      "ressources_pdf": 3,
+      "demande_aide": 2,
+      "merci": 1
+    }
+  },
+  "demander_inscription": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 14,
+    "confused_with": {
+      "question_cours": 4,
+      "microsoft_powerpoint": 3,
+      "securite_informatique": 3
+    }
+  },
+  "demander_thematiques": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 9,
+    "confused_with": {
+      "question_cours": 3,
+      "demande_aide": 2,
+      "ressources_pdf": 1
+    }
+  },
+  "demander_videos": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 9,
+    "confused_with": {
+      "tutoriels_video": 9
+    }
+  },
+  "ask_quiz": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 4,
+    "confused_with": {
+      "question_cours": 2,
+      "ressources_pdf": 1,
+      "merci": 1
+    }
+  },
+  "demande_soutien_pedagogique": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 14,
+    "confused_with": {
+      "demande_aide": 8,
+      "au_revoir": 4,
+      "cloud_computing": 1
+    }
+  },
+  "recherche_cours": {
+    "precision": 0.5,
+    "recall": 0.18181818181818182,
+    "f1-score": 0.26666666666666666,
+    "support": 11,
+    "confused_with": {
+      "gestion_fichiers": 3,
+      "securite_informatique": 2
+    }
+  },
+  "accuracy": 0.380327868852459,
+  "macro avg": {
+    "precision": 0.2076659879426678,
+    "recall": 0.40269578905942544,
+    "f1-score": 0.25571740926413083,
+    "support": 305
+  },
+  "weighted avg": {
+    "precision": 0.19702594008509902,
+    "recall": 0.380327868852459,
+    "f1-score": 0.24116446732506253,
+    "support": 305
+  },
+  "micro avg": {
+    "precision": 0.380327868852459,
+    "recall": 0.380327868852459,
+    "f1-score": 0.380327868852459,
+    "support": 305
+  }
+}

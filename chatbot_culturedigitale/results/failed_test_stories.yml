@@ -1,0 +1,51 @@
+version: "3.1"
+stories:
+- story: happy path 1 (.\tests\test_stories.yml)
+  steps:
+  - intent: greet  # predicted: nlu_fallback: hello there!
+  - action: utter_greet  # predicted: utter_microsoft_excel
+  - intent: mood_great  # predicted: au_revoir: amazing
+  - action: utter_happy  # predicted: utter_microsoft_excel
+- story: happy path 2 (.\tests\test_stories.yml)
+  steps:
+  - intent: greet  # predicted: nlu_fallback: hello there!
+  - action: utter_greet  # predicted: utter_microsoft_excel
+  - intent: mood_great  # predicted: au_revoir: amazing
+  - action: utter_happy  # predicted: utter_microsoft_excel
+  - intent: goodbye  # predicted: nlu_fallback: bye-bye!
+  - action: utter_goodbye
+- story: sad path 1 (.\tests\test_stories.yml)
+  steps:
+  - intent: greet  # predicted: au_revoir: hello
+  - action: utter_greet  # predicted: utter_microsoft_excel
+  - intent: mood_unhappy  # predicted: cloud_computing: not good
+  - action: utter_cheer_up  # predicted: utter_microsoft_excel
+  - action: utter_did_that_help  # predicted: action_listen
+  - intent: affirm  # predicted: au_revoir: yes
+  - action: utter_happy  # predicted: utter_microsoft_excel
+- story: sad path 2 (.\tests\test_stories.yml)
+  steps:
+  - intent: greet  # predicted: au_revoir: hello
+  - action: utter_greet  # predicted: utter_microsoft_excel
+  - intent: mood_unhappy  # predicted: cloud_computing: not good
+  - action: utter_cheer_up  # predicted: utter_microsoft_excel
+  - action: utter_did_that_help  # predicted: action_listen
+  - intent: deny  # predicted: au_revoir: not really
+  - action: utter_goodbye  # predicted: utter_microsoft_excel
+- story: sad path 3 (.\tests\test_stories.yml)
+  steps:
+  - intent: greet  # predicted: au_revoir: hi
+  - action: utter_greet  # predicted: utter_microsoft_excel
+  - intent: mood_unhappy  # predicted: nlu_fallback: very terrible
+  - action: utter_cheer_up  # predicted: utter_microsoft_excel
+  - action: utter_did_that_help  # predicted: action_listen
+  - intent: deny  # predicted: au_revoir: no
+  - action: utter_goodbye  # predicted: utter_microsoft_excel
+- story: say goodbye (.\tests\test_stories.yml)
+  steps:
+  - intent: goodbye  # predicted: nlu_fallback: bye-bye!
+  - action: utter_goodbye
+- story: bot challenge (.\tests\test_stories.yml)
+  steps:
+  - intent: bot_challenge  # predicted: au_revoir: are you a bot?
+  - action: utter_iamabot

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Culture Digitale - Apprentissage en ligne</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="static/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header amélioré -->
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">Culture<span>Digitale</span></a>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="digital-culture-website-enhanced.html".html" class="active">Accueil</a></li>
+                    <li><a href="#resources">Ressources</a></li>
+                    <li><a href="cours.php">Cours</a></li>
+                    <li class="profile-dropdown">
+                        <a href="#" class="profile-link">
+                            <div class="profile-icon">
+                                <img src="https://www.gravatar.com/avatar/?d=mp" alt="Photo de profil" />
+                            </div>
+                            <span>Mon Profil</span>
+                            <i class="fas fa-chevron-down dropdown-icon"></i>
+                        </a>
+                        <div class="dropdown-menu">
+                            <a href="profile.php"><i class="fas fa-user"></i> Voir mon profil</a>
+                            <a href="logout.php"><i class="fas fa-sign-out-alt"></i> Déconnexion</a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h1>Explorez la Culture Digitale</h1>
+                <p>Développez vos compétences numériques avec notre plateforme d'apprentissage interactive. Des cours structurés, des tutoriels pratiques et des quiz pour tester vos connaissances.</p>
+                <div class="hero-buttons">
+                    <a href="cours.php" class="btn">Découvrir les cours <i class="fas fa-arrow-right"></i></a>
+                    <a href="#resources" class="btn btn-secondary">Nos ressources <i class="fas fa-book"></i></a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Resources Section avec des cards améliorées -->
+        <section id="resources" class="resources">
+            <div class="container">
+                <h2 class="section-title">Ressources Complémentaires</h2>
+                <div class="resource-cards">
+                    <!-- Card 1 -->
+                    <div class="resource-card">
+                        <div class="card-icon">
+                            <i class="fas fa-file-pdf"></i>
+                        </div>
+                        <h3>E-books</h3>
+                        <p>Téléchargez nos guides détaillés pour apprendre à votre rythme.</p>
+                        <a href="ebooks.php" class="card-link">Découvrir <i class="fas fa-chevron-right"></i></a>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="resource-card">
+                        <div class="card-icon">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <h3>Tutoriels Vidéo</h3>
+                        <p>Apprenez visuellement avec nos tutoriels vidéo pas à pas.</p>
+                        <a href="videos.php" class="card-link">Regarder <i class="fas fa-chevron-right"></i></a>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="resource-card">
+                        <div class="card-icon">
+                            <i class="fas fa-puzzle-piece"></i>
+                        </div>
+                        <h3>Quiz Interactifs</h3>
+                        <p>Testez vos connaissances avec nos quiz interactifs.</p>
+                        <a href="quiz.php" class="card-link">Commencer <i class="fas fa-chevron-right"></i></a>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="resource-card">
+                        <div class="card-icon">
+                            <i class="fas fa-edit"></i>
+                        </div>
+                        <h3>Exercices pratiques</h3>
+                        <p>Des exercices pratiques avec la correction pour valider vos acquis.</p>
+                        <a href="td.php" class="card-link">S'entraîner <i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <p>&copy; 2025 Culture Digitale. Tous droits réservés.</p>
+            <ul class="footer-links">
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">Mentions légales</a></li>
+                <li><a href="#">Politique de confidentialité</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <!-- Chatbot -->
+    <div class="chatbot-container">
+        <div class="chatbot-toggle">
+            <div class="chatbot-icon"><i class="fas fa-comment-dots"></i></div>
+        </div>
+        <div class="chatbot-window" id="chatbot-window">
+            <div class="chatbot-header">
+                <img src="images/bot.png" alt="Bot" class="bot-avatar">
+                <div class="chatbot-title">Assistant CultureDigitale</div>
+                <div class="chatbot-close">✕</div>
+            </div>
+            <div class="chatbot-messages" id="chatbot-messages">
+                <div class="bot-message">
+                    Bonjour ! Je suis l'assistant de CultureDigitale. Comment puis-je vous aider aujourd'hui ?
+                </div>
+            </div>
+            <div class="chatbot-input-container">
+                <input type="text" id="chatbot-input" placeholder="Posez votre question..." />
+                <button id="chatbot-send">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="static/chatbot.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const toggleBtn = document.querySelector('.chatbot-toggle');
+            const chatbotWindow = document.getElementById('chatbot-window');
+            const closeBtn = document.querySelector('.chatbot-close');
+
+            toggleBtn.addEventListener('click', () => {
+                chatbotWindow.classList.toggle('active');
+            });
+
+            closeBtn.addEventListener('click', () => {
+                chatbotWindow.classList.remove('active');
+            });
+
+            // Nouveau code pour le dropdown du profil
+            const profileDropdown = document.querySelector('.profile-dropdown');
+            const profileLink = document.querySelector('.profile-link');
+
+            // Gérer le clic sur le lien du profil
+            profileLink.addEventListener('click', (e) => {
+                e.preventDefault();
+                profileDropdown.classList.toggle('active');
+            });
+
+            // Fermer le dropdown quand on clique ailleurs sur la page
+            document.addEventListener('click', (e) => {
+                if (!profileDropdown.contains(e.target)) {
+                    profileDropdown.classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html> 

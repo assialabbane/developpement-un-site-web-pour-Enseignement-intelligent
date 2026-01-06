@@ -1,0 +1,28 @@
+[
+  {
+    "tag_name": "entity",
+    "ids_to_tags": {
+      "1": "B-search_term",
+      "2": "I-search_term",
+      "3": "L-search_term",
+      "4": "U-search_term",
+      "5": "B-skill_level",
+      "6": "I-skill_level",
+      "7": "L-skill_level",
+      "8": "U-skill_level",
+      "0": "O"
+    },
+    "tags_to_ids": {
+      "B-search_term": 1,
+      "I-search_term": 2,
+      "L-search_term": 3,
+      "U-search_term": 4,
+      "B-skill_level": 5,
+      "I-skill_level": 6,
+      "L-skill_level": 7,
+      "U-skill_level": 8,
+      "O": 0
+    },
+    "num_tags": 9
+  }
+]
